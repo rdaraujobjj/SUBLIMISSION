@@ -2,890 +2,388 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Sublimission: sublimação e personalizados para kimonos, camisas e equipes. Monte seu pedido e envie pelo WhatsApp.">
-<meta name="theme-color" content="#03050a">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Cestas de presente românticas, premium, de café da manhã e do pai, entregues de moto em todo o Rio de Janeiro. Surpreenda quem você ama!">
+<meta name="theme-color" content="#0e0c0b">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Sublimission">
-<meta property="og:description" content="Sublimission: sublimação e personalizados para kimonos, camisas e equipes. Monte seu pedido e envie pelo WhatsApp.">
-<link rel="icon" href="img/logo-sm.jpg">
-<style>
-:root{color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-body{margin:0}
-img,video{max-width:100%}
-[hidden]{display:none!important}
-</style>
-<title>Sublimission</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800;900&family=Saira:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-/* Layout: dark, diagonal-cut sections echoing the SM monogram; one blue gradient carries the brand. */
-:root{
-  --bg:#03050a; --bg2:#070b15; --panel:#0b1222; --panel2:#101a31; --line:#1a2a4d;
-  --fg:#eef3ff; --mut:#93a1c4; --blue:#2c74ff; --sky:#63b4ff; --green:#1f9d55; --gold:#f2c230;
-  --grad:linear-gradient(135deg,#1a5dff 0%,#4aa3ff 100%);
-  --display:"Saira Condensed","Arial Narrow",Impact,sans-serif;
-  --body:"Saira",system-ui,-apple-system,"Segoe UI",sans-serif;
-  color-scheme:dark;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.55;
-  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
-  overflow-x:hidden;
-}
-img,video{max-width:100%;display:block}
-a{color:inherit;text-decoration:none}
-h1,h2,h3,h4{font-family:var(--display);text-transform:uppercase;line-height:.95;margin:0;letter-spacing:.01em;text-wrap:balance}
-p{margin:0}
-.wrap{max-width:1180px;margin-inline:auto;min-width:0}
-.eyebrow{font-family:var(--display);font-weight:700;letter-spacing:.28em;text-transform:uppercase;font-size:.9rem;color:var(--sky);display:flex;align-items:center;gap:.8rem}
-.eyebrow::before{content:"";width:34px;height:3px;background:var(--grad);transform:skewX(-35deg)}
-.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-:focus-visible{outline:3px solid var(--sky);outline-offset:3px;border-radius:4px}
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Amor em Movimento">
+<meta property="og:title" content="Amor em Movimento | Surpreenda quem você ama!">
+<meta property="og:description" content="Cestas de presente românticas, premium, de café da manhã e do pai, entregues de moto em todo o Rio de Janeiro.">
+<meta property="og:url" content="https://rdaraujobjj.github.io/AMOR-EM-MOVIMENTO/">
+<meta property="og:image" content="https://rdaraujobjj.github.io/AMOR-EM-MOVIMENTO/assets/previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://rdaraujobjj.github.io/AMOR-EM-MOVIMENTO/assets/previa.jpg">
 
-/* header */
-.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px));background:rgba(3,5,10,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.7rem}
-.brand img{height:38px;width:auto;mix-blend-mode:screen}
-nav{display:flex;gap:1.3rem;align-items:center}
-nav a{white-space:nowrap}
-nav a.l{font-family:var(--display);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.9rem;color:var(--mut);transition:color .2s}
-nav a.l:hover{color:var(--fg)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:1.05rem;padding:.85rem 1.6rem;background:var(--grad);color:#fff;border:0;cursor:pointer;clip-path:polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%);transition:filter .2s,transform .2s}
-.btn:hover{filter:brightness(1.15);transform:translateY(-2px)}
-.btn.ghost{background:transparent;color:var(--fg);box-shadow:none;position:relative;clip-path:none;border:2px solid var(--line);padding:.75rem 1.5rem}
-.btn.ghost:hover{border-color:var(--sky)}
-.btn.sm{padding:.6rem 1.2rem;font-size:.95rem}
-
-/* hero */
-.hero{position:relative;margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px));padding-block:3.5rem 4rem;overflow:hidden;
-  background:
-    radial-gradient(60% 70% at 78% 40%,rgba(44,116,255,.28),transparent 70%),
-    repeating-linear-gradient(135deg,rgba(99,180,255,.05) 0 2px,transparent 2px 46px),
-    var(--bg)}
-.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:3rem;align-items:center}
-.hero h1{font-size:clamp(3.4rem,9.2vw,8.2rem);font-weight:900;margin-top:1.2rem;line-height:.88}
-.hero h1 span{display:block}
-.hero p.lead{font-size:1.2rem;color:var(--mut);max-width:34ch;margin-top:1.6rem}
-.hero .cta{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2rem}
-.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2.2rem}
-.chips li{list-style:none;font-family:var(--display);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.85rem;padding:.4rem .9rem;border:1px solid var(--line);color:var(--sky);background:rgba(11,18,34,.7)}
-.chips{padding:0}
-.reel{position:relative;justify-self:center;width:min(100%,340px)}
-.reel::before{content:"";position:absolute;inset:-14px;background:var(--grad);transform:skewY(-4deg) rotate(2deg);opacity:.35;filter:blur(30px)}
-.reel .frame{position:relative;border:2px solid var(--line);background:#000;aspect-ratio:9/16;overflow:hidden;clip-path:polygon(0 0,100% 0,100% calc(100% - 38px),calc(100% - 38px) 100%,0 100%)}
-.reel video{width:100%;height:100%;object-fit:cover}
-.reel .tag{position:absolute;left:0;bottom:0;padding:.5rem 1rem;font-family:var(--display);font-weight:800;letter-spacing:.14em;font-size:.85rem;text-transform:uppercase;background:var(--grad);z-index:2}
-.reel .pause{position:absolute;right:10px;top:10px;z-index:2;background:rgba(3,5,10,.7);color:var(--fg);border:1px solid var(--line);width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:.9rem}
-
-/* ticker */
-.ticker{margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));background:var(--grad);color:#02060f;overflow:hidden;transform:skewY(-1.2deg);margin-block:-.4rem 0;position:relative;z-index:2}
-.ticker div{display:flex;width:max-content;animation:tick 28s linear infinite}
-.ticker span{font-family:var(--display);font-weight:900;letter-spacing:.22em;text-transform:uppercase;font-size:1.15rem;padding:.7rem 1.6rem;white-space:nowrap}
-.ticker span::after{content:"/";margin-left:3.2rem;opacity:.55}
-@keyframes tick{to{transform:translateX(-50%)}}
-
-section{padding-block:5.5rem}
-.sec-head{display:flex;flex-direction:column;gap:1rem;margin-bottom:2.8rem;max-width:60ch}
-.sec-head h2{font-size:clamp(2.4rem,5.6vw,4.4rem);font-weight:900}
-.sec-head p{color:var(--mut)}
-
-/* services */
-.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
-.svc a{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:330px;padding:1.6rem;background:var(--panel);border:1px solid var(--line);overflow:hidden;transition:border-color .25s,transform .25s}
-.svc a::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(3,5,10,.95) 15%,rgba(3,5,10,.1) 75%),var(--img) center/cover;z-index:0;transition:transform .5s}
-.svc a:hover{border-color:var(--sky);transform:translateY(-4px)}
-.svc a:hover::before{transform:scale(1.05)}
-.svc a>*{position:relative;z-index:1}
-.svc h3{font-size:2.1rem;font-weight:800}
-.svc p{color:#b9c6e6;font-size:.98rem;margin-top:.5rem}
-.svc .go{font-family:var(--display);font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--sky);font-size:.85rem;margin-top:1rem}
-
-/* pricing */
-.band{margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px));background:var(--bg2);border-block:1px solid var(--line)}
-.avulso{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem}
-.av{background:var(--panel);border:1px solid var(--line);padding:.8rem;display:flex;flex-direction:column;gap:.8rem;transition:border-color .2s,transform .2s}
-.av:hover{border-color:var(--sky);transform:translateY(-3px)}
-.av img{aspect-ratio:1/1;width:100%;object-fit:cover}
-.av h3{font-size:1.35rem;letter-spacing:.14em;font-weight:700;text-align:center}
-.price{font-family:var(--display);font-weight:800;font-variant-numeric:tabular-nums;line-height:1}
-.av .price{font-size:1.9rem;text-align:center;padding:.5rem;background:rgba(44,116,255,.1);border:1px solid var(--line)}
-.price small{font-size:.5em;margin-right:.2em;opacity:.8}
-.combos{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:3.5rem}
-.combo{position:relative;background:var(--panel);border:1px solid var(--line);padding:1.8rem;display:flex;flex-direction:column;gap:1.4rem}
-.combo.star{background:linear-gradient(160deg,#0a1a45,#07102a);border:2px solid var(--blue);box-shadow:0 0 60px -10px rgba(44,116,255,.55)}
-.badge{align-self:flex-start;font-family:var(--display);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.85rem;padding:.35rem 1rem;background:var(--grad)}
-.combo h3{font-size:2.3rem;font-weight:900}
-.combo .sub{color:var(--mut);letter-spacing:.14em;text-transform:uppercase;font-size:.85rem;margin-top:-.8rem}
-.pics{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
-.pics figure{margin:0}
-.pics img{width:100%;aspect-ratio:4/5;object-fit:cover;border:1px solid var(--line)}
-.pics figcaption{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);text-align:center;margin-top:.4rem}
-.ticks{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
-.ticks li{display:flex;gap:.7rem;align-items:flex-start}
-.ticks li::before{content:"";flex:none;width:18px;height:18px;margin-top:.22em;background:var(--grad);clip-path:polygon(0 55%,18% 40%,40% 62%,82% 12%,100% 28%,40% 100%)}
-.combo .foot{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-top:auto;flex-wrap:wrap}
-.combo .price{font-size:3.2rem}
-
-.price .frete{display:block;font-size:.3em;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-top:.35em;-webkit-text-fill-color:var(--mut)}
-.prods{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;max-width:900px}
-#produtos .prods{grid-template-columns:repeat(3,1fr);max-width:none}
-.prod{background:var(--panel);border:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden;transition:border-color .25s,transform .25s}
-.prod:hover{border-color:var(--sky);transform:translateY(-4px)}
-.prod .stage{aspect-ratio:4/5;display:flex;align-items:flex-end;justify-content:center;background:radial-gradient(70% 60% at 50% 40%,#1b4bb5 0%,#0d1f4f 55%,#08112b 100%);overflow:hidden}
-.prod .stage img{width:100%;height:100%;object-fit:contain;object-position:center bottom}
-.prod .stage.poster{background:#000}
-.prod .stage.mock{align-items:center;padding:0 3%}
-.prod .stage.mock img{height:auto;max-height:100%;object-fit:contain}
-.gym{max-width:none}
-.prod .stage.poster img{object-fit:cover;object-position:center top}
-.prod .pb{padding:1.3rem;display:flex;flex-direction:column;gap:.6rem;align-items:flex-start;flex:1}
-.prod h3{font-size:1.7rem;font-weight:800}
-.prod p{color:var(--mut);font-size:.96rem;margin-bottom:.6rem}
-.prod .price{font-size:2.4rem}
-.prod .btn{margin-top:auto}
-.sz-l{font-family:var(--display);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;color:var(--sky);margin:.9rem 0 .4rem}
-.sizes{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1rem}
-.sizes button{min-width:44px;height:40px;padding:0 .6rem;background:transparent;color:var(--fg);border:1px solid var(--line);font-family:var(--display);font-weight:800;font-size:1rem;cursor:pointer;transition:border-color .15s,background .15s}
-.sizes button:hover{border-color:var(--sky)}
-.sizes button[aria-checked="true"]{background:var(--grad);border-color:transparent;color:#fff}
-.sizes.need{animation:shk .35s}.sizes.need button{border-color:#ff6b6b}
-@keyframes shk{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
-.elinks{display:flex;gap:.8rem;margin-bottom:.6rem}.elinks a{color:var(--sky);border-bottom:1px solid var(--sky);font-weight:600}
-.line .sz{color:var(--mut);font-size:.85rem}
-@media (max-width:980px){.prods,#produtos .prods{grid-template-columns:1fr}.prod .stage{aspect-ratio:1/1}}
-/* kits */
-.kits{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
-.kit{position:relative;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);overflow:hidden}
-.kit img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center top}
-.kit .body{padding:1.6rem;display:flex;flex-direction:column;gap:1rem;flex:1}
-.kit h3{font-size:2.4rem;font-weight:900}
-.kit.bra{border-color:#1b4d32}
-.kit.bra .eyebrow{color:#58d68d}
-.kit.bra .eyebrow::before{background:linear-gradient(90deg,var(--green),var(--gold))}
-.kit.bra h3 em{font-style:normal;background:linear-gradient(90deg,#27ae60,#f2c230);-webkit-background-clip:text;background-clip:text;color:transparent}
-.kit.bra .ticks li::before{background:linear-gradient(135deg,var(--green),var(--gold))}
-.kit .price{font-size:3rem}
-.kit .ask{justify-content:space-between;margin-top:auto;display:flex;align-items:center;gap:1rem;flex-wrap:wrap;color:var(--mut);font-size:.95rem}
-
-/* shirts */
-.shirts{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
-.shirts .poster{border:1px solid var(--line);box-shadow:0 30px 80px -30px rgba(44,116,255,.6)}
-.uses{display:grid;gap:1.2rem;margin-top:2rem}
-.use{display:grid;grid-template-columns:auto 1fr;gap:1.1rem;padding:1.1rem 1.3rem;background:var(--panel);border:1px solid var(--line)}
-.use b{font-family:var(--display);font-size:1.5rem;letter-spacing:.1em;text-transform:uppercase;display:block;color:var(--sky);font-weight:800}
-.use span{color:var(--mut);font-size:.95rem}
-.use i{width:8px;background:var(--grad);transform:skewX(-20deg);display:block}
-
-/* gallery */
-.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
-.gal figure{margin:0;position:relative;overflow:hidden;border:1px solid var(--line)}
-.gal img{width:100%;aspect-ratio:9/14;object-fit:cover;transition:transform .5s}
-.gal figure:hover img{transform:scale(1.05)}
-.gal figcaption{position:absolute;inset:auto 0 0 0;padding:2.5rem 1rem .9rem;background:linear-gradient(0deg,rgba(3,5,10,.92),transparent);font-family:var(--display);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.95rem}
-
-/* steps + diffs */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
-.step{position:relative;padding:1.6rem;background:var(--panel);border:1px solid var(--line);counter-increment:s}
-.step::before{content:counter(s);font-family:var(--display);font-weight:900;font-size:4.6rem;line-height:.8;display:block;margin-bottom:.8rem;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.step h3{font-size:1.6rem;font-weight:800;margin-bottom:.5rem}
-.step p{color:var(--mut);font-size:.96rem}
-.diffs{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-block:1px solid var(--line)}
-.diff{min-width:0;padding:2rem 1.5rem;border-right:1px solid var(--line)}
-.diff:last-child{border-right:0}
-.diff svg{width:38px;height:38px;stroke:var(--sky);fill:none;stroke-width:1.6;margin-bottom:1rem}
-.diff h3{font-size:1.4rem;letter-spacing:.06em;font-weight:800}
-.diff p{color:var(--mut);font-size:.95rem;margin-top:.4rem}
-
-.infos{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
-.inf{background:var(--panel);border:1px solid var(--line);padding:1.6rem;min-width:0}
-.inf svg{width:38px;height:38px;stroke:var(--sky);fill:none;stroke-width:1.6;margin-bottom:1rem}
-.inf h3{font-size:1.5rem;font-weight:800;margin-bottom:.4rem}
-.inf p{color:var(--mut);font-size:.98rem}
-.inf b{color:var(--fg);font-weight:600}
-.care{margin-top:1.2rem;padding:1.6rem;border:1px solid var(--line);background:linear-gradient(90deg,rgba(44,116,255,.12),transparent);display:flex;gap:2rem;align-items:center;flex-wrap:wrap}
-.care h3{font-size:1.6rem;font-weight:800}
-@media (max-width:980px){.infos{grid-template-columns:1fr 1fr}}
-@media (max-width:640px){.infos{grid-template-columns:1fr}}
-.cnt{display:inline-grid;place-items:center;min-width:1.5em;height:1.5em;margin-left:.5em;padding:0 .35em;background:#fff;color:#0a1a45;border-radius:99px;font-size:.85em;line-height:1}
-.cnt[hidden]{display:none}
-.ftot{margin-left:.6em;opacity:.9;font-weight:700}
-.ftot[hidden]{display:none}
-.pick{position:relative;text-align:left;font:inherit;color:var(--fg);background:#060a14;border:1px solid var(--line);padding:.9rem 1rem;display:grid;gap:.15rem;cursor:pointer;transition:border-color .15s,background .15s;min-width:0}
-.pick:hover{border-color:var(--sky)}
-.pick b{padding-right:2.2rem;font-family:var(--display);font-size:1.2rem;letter-spacing:.04em;text-transform:uppercase;font-weight:800;line-height:1.05}
-.pick small{color:var(--mut);font-size:.82rem;line-height:1.3}
-.pick em{font-style:normal;font-family:var(--display);font-weight:800;color:var(--sky);font-size:1.15rem;margin-top:.2rem}
-.pick .plus{position:absolute;right:.8rem;top:.8rem;width:28px;height:28px;display:grid;place-items:center;background:var(--grad);font-family:var(--display);font-weight:900;font-size:1.3rem;clip-path:polygon(20% 0,100% 0,80% 100%,0 100%)}
-.pick.in{border-color:var(--blue);background:linear-gradient(160deg,#0f2a6b,#091535)}
-.lines{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
-.line{display:grid;grid-template-columns:1fr auto;gap:.3rem .8rem;border-bottom:1px solid var(--line);padding-bottom:.8rem}
-.line .nm{font-weight:600;line-height:1.25;min-width:0}
-.line .pr{text-align:right;font-variant-numeric:tabular-nums;font-family:var(--display);font-weight:800;font-size:1.15rem}
-.line .ctl{display:flex;align-items:center;gap:.5rem}
-.line .ctl button{width:30px;height:30px;background:#060a14;color:var(--fg);border:1px solid var(--line);cursor:pointer;font-size:1.1rem;line-height:1}
-.line .ctl button:hover{background:var(--blue)}
-.line .ctl span{min-width:1.6em;text-align:center;font-weight:600;font-variant-numeric:tabular-nums}
-.line .rm{background:none!important;border:0!important;color:var(--mut)!important;font-size:.82rem!important;width:auto!important;text-decoration:underline;margin-left:.4rem}
-.empty{color:var(--mut);font-size:.95rem;margin:0}
-.cnt2{display:inline-grid;place-items:center;min-width:1.6em;height:1.6em;margin-left:.4rem;padding:0 .4em;background:var(--blue);border-radius:99px;font-size:.6em;vertical-align:middle}
-.sum .btn[aria-disabled="true"]{opacity:.45;pointer-events:none;filter:grayscale(.4)}
-.clear{background:none;border:0;color:var(--mut);text-decoration:underline;cursor:pointer;font:inherit;font-size:.9rem;justify-self:center}
-.clear:hover{color:var(--fg)}
-.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:40;background:#0d1b4a;border:1px solid var(--blue);padding:.7rem 1.1rem;display:flex;gap:1rem;align-items:center;box-shadow:0 12px 40px -8px rgba(44,116,255,.7);max-width:calc(100vw - 32px);font-size:.95rem}
-.toast[hidden]{display:none}
-.toast a{color:var(--sky);font-weight:600;white-space:nowrap}
-.gymtools{margin:-1.4rem 0 2rem}
-.gym{grid-template-columns:repeat(3,1fr)!important}
-.gym .stage{aspect-ratio:1/1!important}
-.gym .stage img{object-fit:contain}
-.gym .stage.uch{background:#0b0d12}
-.gym .stage.uch img{object-fit:cover;width:100%;height:100%}
-.thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:.4rem;padding:.6rem .6rem 0;background:var(--panel)}
-.th{padding:0;border:2px solid var(--line);background:#000;cursor:pointer;aspect-ratio:1/1;overflow:hidden}
-.th img{width:100%;height:100%;object-fit:cover}
-.th.on{border-color:var(--sky)}
-.modal{position:fixed;inset:0;z-index:60;background:rgba(2,3,10,.88);display:grid;place-items:center;padding:16px}
-.modal[hidden]{display:none}
-.mbox{position:relative;max-width:min(560px,100%);max-height:100%;overflow:auto}
-.mbox img{width:100%;height:auto;display:block}
-.mclose{position:absolute;right:8px;top:8px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:rgba(3,5,10,.85);color:#fff;font-size:1.5rem;cursor:pointer;line-height:1}
-@media (max-width:980px){.gym{grid-template-columns:1fr!important}}
-
-.burger{display:none;width:44px;height:44px;border:1px solid var(--line);background:var(--panel);cursor:pointer;padding:0;flex-direction:column;justify-content:center;align-items:center;gap:5px}
-.burger span{display:block;width:20px;height:2px;background:var(--fg);transition:transform .2s,opacity .2s}
-.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
-.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
-.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.menu{position:absolute;left:0;right:0;top:100%;background:rgba(3,5,10,.98);border-bottom:1px solid var(--line);padding:.6rem max(16px,env(safe-area-inset-left,0px)) 1rem;display:grid;gap:0}
-.menu[hidden]{display:none}
-.menu a{font-family:var(--display);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:1.1rem;padding:.85rem 0;border-bottom:1px solid var(--line)}
-.menu a:last-child{border:0;color:var(--sky)}
-.top .wrap{position:relative}
-@media (max-width:1180px){
-  .burger{display:flex;order:3}
-  .top .wrap{gap:.7rem}
-  .brand{margin-right:auto}
-}
-@media (min-width:1181px){.menu{display:none!important}}
-/* order */
-.order{display:grid;grid-template-columns:1.4fr .8fr;gap:1.6rem;align-items:start}
-.steps-f{display:grid;gap:1.4rem;min-width:0}
-fieldset{border:1px solid var(--line);background:var(--panel);padding:1.4rem;margin:0;min-width:0}
-legend{float:left;width:100%;padding:0;margin-bottom:1rem;font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:1.25rem;display:flex;align-items:center;gap:.7rem}
-legend+*{clear:both}
-legend small{color:var(--mut);font-weight:600;letter-spacing:.06em;font-size:.8em}
-.n{display:inline-grid;place-items:center;width:30px;height:30px;background:var(--grad);font-size:1rem;clip-path:polygon(20% 0,100% 0,80% 100%,0 100%)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
-.chips2{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem}
-.chip{position:relative;display:block;min-width:0;font-family:var(--body);font-weight:400;letter-spacing:normal;text-transform:none;font-size:1rem;color:var(--fg);gap:0}
-.chip input,.seg input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer;margin:0}
-.chip .c{display:grid;gap:.15rem;padding:.9rem 1rem;background:#060a14;border:1px solid var(--line);height:100%;transition:border-color .15s,background .15s}
-.chip b{font-family:var(--display);font-size:1.2rem;letter-spacing:.04em;text-transform:uppercase;font-weight:800;line-height:1.05}
-.chip small{color:var(--mut);font-size:.82rem;line-height:1.3;letter-spacing:normal;text-transform:none;font-weight:400}
-.chip em{font-style:normal;font-family:var(--display);font-weight:800;color:var(--sky);font-size:1.15rem;margin-top:.2rem}
-.chip:hover .c{border-color:var(--sky)}
-.chip input:checked+.c{border-color:var(--blue);background:linear-gradient(160deg,#0f2a6b,#091535);box-shadow:0 0 0 1px var(--blue),0 10px 30px -12px rgba(44,116,255,.7)}
-.chip input:focus-visible+.c,.seg input:focus-visible+span{outline:3px solid var(--sky);outline-offset:2px}
-.stepper{display:flex;align-items:stretch;width:fit-content;border:1px solid var(--line)}
-.stepper button{width:54px;font-size:1.7rem;line-height:1;background:#060a14;color:var(--fg);border:0;cursor:pointer;font-family:var(--display)}
-.stepper button:hover{background:var(--blue)}
-.stepper input{width:76px;text-align:center;border:0;border-inline:1px solid var(--line);font-family:var(--display);font-size:1.7rem;font-weight:800;padding:.5rem 0;-moz-appearance:textfield}
-.stepper input::-webkit-outer-spin-button,.stepper input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
-.seg{display:grid;gap:.5rem}
-.seg label{position:relative;display:block;padding:0;font:inherit;letter-spacing:normal;text-transform:none;color:var(--fg)}
-.seg span{display:flex;justify-content:space-between;gap:.6rem;align-items:center;padding:.8rem 1rem;background:#060a14;border:1px solid var(--line);font-size:.98rem;transition:border-color .15s,background .15s}
-.seg small{color:var(--sky);font-weight:600;font-size:.9rem;white-space:nowrap}
-.seg input:checked+span{border-color:var(--blue);background:linear-gradient(160deg,#0f2a6b,#091535);box-shadow:0 0 0 1px var(--blue)}
-label{display:grid;gap:.4rem;font-family:var(--display);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.85rem;color:var(--sky);min-width:0}
-input,select,textarea{font:inherit;font-size:1rem;color:var(--fg);background:#060a14;border:1px solid var(--line);padding:.75rem .9rem;width:100%;min-width:0;border-radius:0;letter-spacing:normal;text-transform:none}
-input:focus,textarea:focus{border-color:var(--sky);outline:0;box-shadow:0 0 0 3px rgba(99,180,255,.25)}
-textarea{min-height:92px;resize:vertical}
-.sum{position:sticky;top:calc(88px + env(safe-area-inset-top,0px));background:linear-gradient(170deg,#0a1a45,#07102a);border:2px solid var(--blue);box-shadow:0 0 60px -14px rgba(44,116,255,.55);padding:1.6rem;display:grid;gap:1rem;min-width:0}
-.sum h3{font-size:1.8rem;font-weight:900}
-.sum dl{margin:0;display:grid;gap:.6rem}
-.sum dl div{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);padding-bottom:.6rem}
-.sum dt{color:var(--mut);font-size:.92rem}
-.sum dd{margin:0;text-align:right;font-weight:500;min-width:0}
-.total{display:grid;gap:.2rem}
-.total span{font-family:var(--display);letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--mut);font-size:.9rem}
-.total strong{font-family:var(--display);font-weight:900;font-size:2.8rem;line-height:1;font-variant-numeric:tabular-nums}
-.total small{color:var(--mut);font-size:.85rem}
-.sum .btn{width:100%;padding-block:1rem}
-.sum details summary{cursor:pointer;color:var(--sky);font-size:.92rem}
-.sum details textarea{margin-top:.6rem;min-height:150px;font-size:.9rem;color:#cfe0ff}
-.note{font-size:.88rem;color:var(--mut)}
-
-.qbar{margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding:.35rem max(16px,env(safe-area-inset-left,0px));background:#02030a;border-bottom:1px solid var(--line);text-align:center}
-.qbar p{margin:0;font-size:.72rem;letter-spacing:.04em;color:var(--mut);line-height:1.4}
-.qbar span{color:var(--sky);font-family:var(--display);font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-left:.5em}
-.quote{margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px));padding-block:6rem;text-align:center;border-top:1px solid var(--line);
-  background:radial-gradient(50% 90% at 50% 0%,rgba(44,116,255,.22),transparent 70%),repeating-linear-gradient(135deg,rgba(99,180,255,.04) 0 2px,transparent 2px 46px),var(--bg)}
-.qmark{width:56px;fill:url(#none);fill:var(--blue);opacity:.9;margin:0 auto 1.4rem;display:block;transform:skewX(-8deg)}
-.quote blockquote{margin:0}
-.quote p{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(2.4rem,6.4vw,5.4rem);line-height:.95;max-width:16ch;margin:0 auto;text-wrap:balance}
-.quote cite{display:block;margin-top:1.6rem;font-style:normal;font-family:var(--display);font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--sky);font-size:1rem}
-.quote cite::before{content:"";display:inline-block;width:34px;height:3px;background:var(--grad);transform:skewX(-35deg);margin-right:.9rem;vertical-align:middle}
-footer{margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px));background:#02030a;border-top:1px solid var(--line);padding-block:4rem 5.5rem}
-.fgrid{display:grid;grid-template-columns:1.3fr .9fr 1.1fr;gap:3rem 2.5rem}
-.fbrand img{height:56px;width:auto;mix-blend-mode:screen}
-.fbrand .slogan{font-family:var(--display);font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--sky);margin-top:1.4rem;font-size:1.05rem}
-.fdesc{color:var(--mut);font-size:.95rem;margin-top:.6rem;max-width:34ch}
-footer h4{font-size:1.05rem;letter-spacing:.24em;color:var(--mut);margin-bottom:1.1rem;font-weight:700}
-.fnav{display:grid;gap:.6rem;align-content:start}
-.fnav h4{margin-bottom:.5rem}
-.fnav a{color:var(--fg);font-size:.98rem;width:fit-content;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
-.fnav a:hover{color:var(--sky);border-color:var(--sky)}
-.fcontact{display:grid;gap:.8rem;align-content:start}
-.fcontact h4{margin-bottom:.2rem}
-.fbtn{display:flex;align-items:center;gap:1rem;padding:.9rem 1.1rem;background:var(--panel);border:1px solid var(--line);transition:border-color .2s,transform .2s}
-.fbtn:hover{border-color:var(--sky);transform:translateX(4px)}
-.fbtn svg{width:30px;height:30px;flex:none;stroke:var(--sky);fill:none;stroke-width:1.6}
-.fbtn span{font-family:var(--display);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:1.1rem;line-height:1.1}
-.fbtn small{display:block;font-family:var(--body);font-weight:500;letter-spacing:.02em;text-transform:none;color:var(--mut);font-size:.92rem;margin-top:.15rem}
-.fbottom{grid-column:1/-1;display:flex;justify-content:space-between;gap:1rem 2rem;align-items:center;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:1.6rem}
-.fchips{display:flex;gap:.6rem;flex-wrap:wrap;list-style:none;margin:0;padding:0}
-.fchips li{font-family:var(--display);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.82rem;padding:.35rem .8rem;border:1px solid var(--line);color:var(--sky)}
-.fbottom small{color:var(--mut);font-size:.85rem}
-@media (max-width:980px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}}
-@media (max-width:640px){.fgrid{grid-template-columns:1fr}.quote{padding-block:4rem}.qbar p{font-size:.68rem}}
-
-.fab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:25}
-.fab .btn{box-shadow:0 12px 40px -8px rgba(44,116,255,.8)}
-
-.rv{animation:rise .8s both}
-@keyframes rise{from{opacity:.001;transform:translateY(18px)}to{opacity:1;transform:none}}
-
-@media (max-width:1180px){nav a.l{display:none}}
-@media (max-width:980px){
-  .hero .wrap,.shirts,.order{grid-template-columns:1fr}
-  .sum{position:static}
-  .svc,.kits,.combos{grid-template-columns:1fr}
-  .avulso{grid-template-columns:repeat(3,1fr)}
-  .steps,.diffs{grid-template-columns:1fr 1fr}
-  .diff:nth-child(2){border-right:0}
-  .diff:nth-child(-n+2){border-bottom:1px solid var(--line)}
-  .gal{grid-template-columns:1fr 1fr}
-  .reel{width:min(100%,300px)}
-}
-@media (max-width:640px){
-  body{font-size:16px}
-  nav a.l{display:none}
-  section{padding-block:3.8rem}
-  .avulso{grid-template-columns:1fr 1fr}
-  .avulso .av:last-child{grid-column:1/-1}
-  .steps,.diffs{grid-template-columns:1fr}
-  .diff{border-right:0!important;border-bottom:1px solid var(--line)}
-  .diff:last-child{border-bottom:0}
-  .two,.chips2{grid-template-columns:1fr}
-  fieldset{padding:1.1rem}
-  .combo{padding:1.2rem}
-  .combo h3{font-size:1.9rem}
-  .brand img{height:30px}
-  .hero{padding-block:2.4rem 3rem}
-}
-@media (prefers-reduced-motion:reduce){
-  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-}
-@media (max-width:640px){
-  .svc,.prods,.gal,.steps,.infos,.combos{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:.9rem;
-    margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px));
-    scroll-padding-inline:max(16px,env(safe-area-inset-left,0px));scrollbar-width:none;padding-bottom:.4rem;max-width:none}
-  .svc::-webkit-scrollbar,.prods::-webkit-scrollbar,.gal::-webkit-scrollbar,.steps::-webkit-scrollbar,.infos::-webkit-scrollbar,.combos::-webkit-scrollbar{display:none}
-  .svc>a,.prods>.prod,.gal>figure,.steps>.step,.infos>.inf,.combos>.combo{flex:0 0 82%;min-width:0;scroll-snap-align:start}
-  .gal>figure{flex-basis:62%}
-  .svc a{min-height:250px}
-  section{padding-block:2.6rem}
-  .sec-head{margin-bottom:1.4rem;gap:.7rem}
-  .sec-head h2{font-size:clamp(1.9rem,8.5vw,2.4rem)}
-  .hero{padding-block:1.6rem 2.2rem}
-  .hero .wrap{gap:1.6rem}
-  .hero h1{font-size:clamp(2.7rem,13vw,3.3rem);margin-top:.8rem}
-  .hero p.lead{font-size:1.02rem;margin-top:1rem}
-  .hero .cta{margin-top:1.2rem}.chips{margin-top:1.2rem}
-  .reel{width:min(100%,210px)}
-  .btn{font-size:.95rem;padding:.75rem 1.2rem}
-  .quote{padding-block:3rem}.quote p{font-size:clamp(1.9rem,9vw,2.4rem)}
-  .chips2{grid-template-columns:1fr 1fr!important;gap:.5rem}
-  .pick{padding:.7rem .7rem}.pick b{font-size:.95rem;padding-right:1.6rem}.pick small{display:none}.pick em{font-size:1rem}
-  .pick .plus{right:.5rem;top:.5rem;width:22px;height:22px;font-size:1rem}
-  fieldset{padding:1rem}legend{font-size:1.05rem;margin-bottom:.7rem}
-  .step{padding:1.1rem}.step::before{font-size:3rem}
-  .combo{padding:1.1rem;gap:1rem}.combo .price{font-size:2.4rem}
-  .prod .pb{padding:1rem}.prod h3{font-size:1.4rem}.prod .price{font-size:2rem}
-  .inf{padding:1.1rem}
-  .diffs{grid-template-columns:1fr 1fr}.diff{padding:1.1rem .9rem;border-right:0!important;border-bottom:1px solid var(--line)}
-  .diff:last-child{border-bottom:1px solid var(--line)}.diff svg{width:30px;height:30px}.diff h3{font-size:1.1rem}.diff p{font-size:.85rem}
-  .care{padding:1.1rem}
-  footer{padding-block:2.4rem 5.5rem}
-  .gymtools{margin:-.6rem 0 1.2rem}
-  .shirts{gap:1.6rem}
-  .hero .chips{display:none}
-  .reel{width:min(100%,180px)}
-  .combo.star .ticks{display:none}
-  .fnav,.fdesc{display:none}
-  textarea{min-height:70px}
-  .prod .stage.poster{aspect-ratio:4/5}
-}
-</style>
+<link rel="icon" href="./assets/f76cb3e0248f22117e59b9e97e96c14b.jpg">
+<title>Amor em Movimento</title>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
 </head>
 <body>
-<div class="qbar"><p>“Ideias são sonhos que podem mudar o mundo.”</p></div>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#topo" aria-label="Sublimission"><img src="img/logo-h.jpg" alt="Sublimission" width="150" height="38"></a>
-    <button type="button" class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
-    <nav aria-label="Principal">
-      <a class="l" href="#servicos">Serviços</a>
-      <a class="l" href="#precos">Personalização</a>
-      <a class="l" href="#produtos">Produtos</a>
-      <a class="l" href="#treino">Treino</a>
-      <a class="l" href="#camisas">Camisas</a>
-      <a class="l" href="#como">Como funciona</a>
-      <a class="l" href="#info">Informações</a>
-      <a class="btn sm cartlink" href="#pedido">Carrinho<span class="cnt" hidden>0</span></a>
-    </nav>
-  </div>
-<div class="menu" id="menu" hidden>
-    <a href="#servicos">Serviços</a><a href="#precos">Personalização</a><a href="#produtos">Produtos</a><a href="#treino">Roupas para treino</a><a href="#camisas">Camisas</a><a href="#como">Como funciona</a><a href="#info">Informações</a><a href="#pedido">Carrinho</a>
-  </div>
-</header>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&amp;family=Inter:wght@400;500;600&amp;family=Pinyon+Script&amp;display=swap">
+<style>
+body{margin:0;background:#0e0c0b;font-family:'Inter',system-ui,sans-serif}
+a{color:#d4af37}a:hover{color:#f0cf6a}
+html{scroll-behavior:smooth}#cestas{scroll-margin-top:72px}
+@keyframes aemBeat{0%,100%{transform:scale(1)}50%{transform:scale(1.28)}}
+@keyframes aemShine{0%{background-position:0 0}100%{background-position:200% 0}}
+.aem-heart{display:inline-block;color:#d4af37;opacity:.7;font-size:.75em;margin:0 12px}
+.aem-top b{font-weight:500}
+.aem-card{transition:transform .25s,box-shadow .25s}.aem-card:hover{transform:translateY(-6px);box-shadow:0 14px 34px rgba(0,0,0,.55)}
+a[href^="https://wa.me"],button[data-add],button[data-open]{transition:filter .2s}a[href^="https://wa.me"]:hover,button[data-add]:hover{filter:brightness(1.12)}
+.aem-snow{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.aem-snow i{position:absolute;top:-6%;color:#fff;opacity:.75;font-style:normal;animation:aemFall linear infinite}
+@keyframes aemFall{from{top:-6%;transform:translateX(0) rotate(0)}to{top:104%;transform:translateX(26px) rotate(180deg)}}
+@keyframes aemTw{0%,100%{opacity:.4}50%{opacity:1}}
+.aem-star{display:inline-block;animation:aemTw 2.4s ease-in-out infinite}
+@media(max-width:640px){.aem-hc{display:none!important}h1{font-size:38px!important}h2{font-size:30px!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</helmet>
+<div style="background:#0e0c0b;color:#f3ece3;font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;width:100%;box-sizing:border-box">
 
-<main id="topo">
-<div class="hero">
-  <div class="wrap">
-    <div class="rv">
-      <div class="eyebrow">Sublimação e personalizados</div>
-      <h1><span>Seu kimono.</span><span class="grad">Sua identidade.</span></h1>
-      <p class="lead">Estampa em alta definição no kimono, na camisa e no uniforme da sua equipe. Nome, logo, @ e arte do jeito que você quiser.</p>
-      <div class="cta">
-        <a class="btn" href="#produtos">Comprar agora</a>
-        <a class="btn ghost" data-contact href="#pedido">Falar no WhatsApp</a>
-      </div>
-      <ul class="chips">
-        <li>Kimonos</li><li>Equipes</li><li>Camisas</li><li>Eventos</li>
-      </ul>
-    </div>
-    <div class="reel rv" style="animation-delay:.15s">
-      <div class="frame">
-        <video id="reel" src="media/hero.mp4" poster="img/hero-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Estampa de nome e equipe em kimono feita pela Sublimission"></video>
-        <button class="pause" id="pauseBtn" type="button" aria-label="Pausar vídeo">❚❚</button>
-        <span class="tag">Feito na Sublimission</span>
-      </div>
-    </div>
-  </div>
+<!-- Cabeçalho -->
+<div style="border-bottom:1px solid #2a221d;position:sticky;top:0;z-index:50;background:rgba(14,12,11,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)">
+<div style="max-width:1200px;margin:0 auto;padding:20px 24px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+<div style="display:flex;align-items:center;gap:12px">
+<img src="./assets/f76cb3e0248f22117e59b9e97e96c14b.jpg" alt="Logo Amor em Movimento" width="52" height="52" style="width:52px;height:52px;border-radius:50%;display:block">
+<span style="font-family:'Playfair Display',Georgia,serif;font-size:24px;font-weight:700;color:#d4af37;letter-spacing:.01em">Amor em Movimento</span>
+</div>
+<div style="display:flex;gap:16px;align-items:center"><a href="#cestas" style="display:inline-flex;align-items:center;min-height:44px;padding:0 4px;color:#f3ece3;text-decoration:none;font-weight:500">Ver cestas</a>
+<button type="button" data-open class="aem-hc" style="min-height:44px;padding:0 18px;background:transparent;color:#d4af37;border:1px solid #d4af37;border-radius:4px;font:600 15px Inter,system-ui,sans-serif;cursor:pointer">Carrinho</button></div>
+</div>
 </div>
 
-<div class="ticker" aria-hidden="true"><div>
-  <span>Sua marca</span><span>Sua história</span><span>Seu legado</span><span>Sua marca</span><span>Sua história</span><span>Seu legado</span>
-  <span>Sua marca</span><span>Sua história</span><span>Seu legado</span><span>Sua marca</span><span>Sua história</span><span>Seu legado</span>
-</div></div>
+<!-- Natal em destaque -->
+<div id="natal" style="position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,rgba(163,13,38,.38),transparent 65%),#0e0c0b;border-bottom:1px solid #2a221d">
+<div class="aem-snow" aria-hidden="true"><i style="left:4%;font-size:14px;animation-duration:11s;animation-delay:-2s">&#10052;</i><i style="left:10%;font-size:22px;animation-duration:15s;animation-delay:-7s">&#10052;</i><i style="left:17%;font-size:12px;animation-duration:9s;animation-delay:-4s">&#10052;</i><i style="left:24%;font-size:18px;animation-duration:13s;animation-delay:-1s">&#10052;</i><i style="left:31%;font-size:10px;animation-duration:10s;animation-delay:-6s">&#10052;</i><i style="left:38%;font-size:24px;animation-duration:16s;animation-delay:-9s">&#10052;</i><i style="left:45%;font-size:14px;animation-duration:12s;animation-delay:-3s">&#10052;</i><i style="left:52%;font-size:20px;animation-duration:14s;animation-delay:-8s">&#10052;</i><i style="left:59%;font-size:12px;animation-duration:9s;animation-delay:-5s">&#10052;</i><i style="left:66%;font-size:18px;animation-duration:13s;animation-delay:-0s">&#10052;</i><i style="left:73%;font-size:26px;animation-duration:17s;animation-delay:-10s">&#10052;</i><i style="left:80%;font-size:12px;animation-duration:10s;animation-delay:-2s">&#10052;</i><i style="left:87%;font-size:20px;animation-duration:15s;animation-delay:-6s">&#10052;</i><i style="left:93%;font-size:14px;animation-duration:11s;animation-delay:-4s">&#10052;</i><i style="left:97%;font-size:10px;animation-duration:9s;animation-delay:-7s">&#10052;</i><i style="left:48%;font-size:10px;animation-duration:12s;animation-delay:-11s">&#10052;</i></div>
+<div style="position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:56px 24px 64px;box-sizing:border-box;display:flex;flex-direction:column;gap:32px;align-items:center">
+<div style="text-align:center;display:flex;flex-direction:column;gap:10px;max-width:680px">
+<div style="font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#d4af37"><span class="aem-star">&#10022;</span> Natal Amor em Movimento <span class="aem-star">&#10022;</span></div>
+<h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:42px;line-height:1.15;text-wrap:balance">Neste Natal, presenteie com carinho</h2>
+<p style="margin:0;color:#b9afa4">Duas cestas premium com bebida, entregues de moto na porta de quem você ama. R$ 200 cada.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:24px;width:100%;max-width:880px">
+<div class="aem-card" style="flex:1 1 300px;min-width:0;background:rgba(14,12,11,.88);border:1px solid #d4af37;border-radius:8px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 40px rgba(0,0,0,.5)">
+<img src="./assets/natal-espumante.jpg" alt="Cesta de Natal com espumante, uvas, Ferrero Rocher e Nutella B-ready" style="width:100%;height:300px;object-fit:cover;display:block;border-bottom:1px solid #d4af37">
+<div style="padding:24px;display:flex;flex-direction:column;gap:12px;flex:1">
+<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:26px;font-weight:700">Premium com Espumante</h3>
+<p style="margin:0;color:#b9afa4;flex:1">Espumante, uvas, Ferrero Rocher e Nutella B-ready, com laço de cetim.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
+<div data-price="espumante" style="font-family:'Playfair Display',Georgia,serif;font-size:34px;font-weight:700;color:#d4af37">R$ 200</div>
+<div style="display:flex;flex-wrap:wrap;gap:10px"><a data-pedir="espumante" href="https://wa.me/5521995851494?text=Ol%C3%A1!%20Quero%20pedir%20a%20cesta%20(R%24%20200)." style="display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;background:#d4af37;color:#0e0c0b;font-weight:600;text-decoration:none;border-radius:4px">Pedir</a><button type="button" data-add="espumante" style="min-height:46px;padding:0 16px;background:transparent;color:#d4af37;font-weight:600;border:1px solid #d4af37;border-radius:4px;font-size:15px;cursor:pointer">+ Carrinho</button></div>
+</div>
+</div>
+</div>
+<div class="aem-card" style="flex:1 1 300px;min-width:0;background:rgba(14,12,11,.88);border:1px solid #d4af37;border-radius:8px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 40px rgba(0,0,0,.5)">
+<img src="./assets/natal-vinho.jpg" alt="Cesta de Natal com vinho tinto, chocolates Lindt e Ferrero Rocher" style="width:100%;height:300px;object-fit:cover;display:block;border-bottom:1px solid #d4af37">
+<div style="padding:24px;display:flex;flex-direction:column;gap:12px;flex:1">
+<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:26px;font-weight:700">Premium com Vinho</h3>
+<p style="margin:0;color:#b9afa4;flex:1">Vinho tinto, chocolates Lindt e Ferrero Rocher, em caixa com laço vermelho.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
+<div data-price="vinho" style="font-family:'Playfair Display',Georgia,serif;font-size:34px;font-weight:700;color:#d4af37">R$ 200</div>
+<div style="display:flex;flex-wrap:wrap;gap:10px"><a data-pedir="vinho" href="https://wa.me/5521995851494?text=Ol%C3%A1!%20Quero%20pedir%20a%20cesta%20(R%24%20200)." style="display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;background:#d4af37;color:#0e0c0b;font-weight:600;text-decoration:none;border-radius:4px">Pedir</a><button type="button" data-add="vinho" style="min-height:46px;padding:0 16px;background:transparent;color:#d4af37;font-weight:600;border:1px solid #d4af37;border-radius:4px;font-size:15px;cursor:pointer">+ Carrinho</button></div>
+</div>
+</div>
+</div>
+</div>
+<div style="font-size:13px;color:#7d7168;text-align:center">Rótulos e itens mediante disponibilidade de estoque. Venda de bebida alcoólica apenas para maiores de 18 anos.</div>
+</div>
+</div>
 
-<section id="servicos"><div class="wrap">
-  <div class="sec-head">
-    <div class="eyebrow">O que fazemos</div>
-    <h2>Três jeitos de <span class="grad">vestir sua marca</span></h2>
-  </div>
-  <div class="svc">
-    <a href="#precos" style="--img:url(img/completo-costas.jpg)">
-      <h3>Kimono personalizado</h3>
-      <p>Seu kimono com nome, logo e arte em alta definição.</p>
-      <span class="go">Ver valor →</span>
-    </a>
-    <a href="#produtos" style="--img:url(img/kimono-bra.jpg)">
-      <h3>Padronização de equipes</h3>
-      <p>Nome do atleta e sigla BRA nas costas, com o mesmo padrão para toda a equipe.</p>
-      <span class="go">Ver padronização →</span>
-    </a>
-    <a href="#camisas" style="--img:url(img/camisas.jpg)">
-      <h3>Camisas personalizadas</h3>
-      <p>Para eventos, equipes e grupos de corrida, com cores vibrantes e arte do seu projeto.</p>
-      <span class="go">Ver camisas →</span>
-    </a>
-  </div>
-</div></section>
+<!-- Hero -->
+<div style="background:radial-gradient(ellipse at 78% 25%,rgba(212,175,55,.16),transparent 55%),#0e0c0b">
+<div style="max-width:1200px;margin:0 auto;padding:88px 24px 96px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+<div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:24px">
+<div style="font-family:'Pinyon Script','Playfair Display',Georgia,serif;font-style:italic;font-size:clamp(36px,6vw,56px);line-height:1.1;color:#d4af37;margin-bottom:-6px">Surpreenda quem você ama!</div>
+<div style="font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#d4af37">Cestas de presente · Rio de Janeiro</div>
+<h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:60px;line-height:1.08;text-wrap:balance;color:#f3ece3">Transformando presentes em momentos inesquecíveis</h1>
+<p style="margin:0;font-size:19px;color:#b9afa4;max-width:520px">Cestas românticas, premium, de café da manhã e do pai, montadas com carinho e entregues de moto em todo o Rio de Janeiro.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+<a href="https://wa.me/5521995851494?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido%20na%20Amor%20em%20Movimento." style="display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:#d4af37;color:#0e0c0b;font-weight:600;text-decoration:none;border-radius:4px">Pedir pelo WhatsApp</a>
+<a href="#cestas" style="display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border:1px solid #d4af37;color:#d4af37;font-weight:500;text-decoration:none;border-radius:4px">Ver as cestas</a>
+</div>
+<div style="font-size:15px;color:#b9afa4">WhatsApp: (21) 99585-1494</div>
+</div>
+<div style="flex:1 1 320px;min-width:0;display:flex;justify-content:center">
+<video autoplay muted loop playsinline preload="auto" poster="./assets/destaque-capa.jpg" aria-label="Cesta Com Amor sendo entregue de surpresa a um casal" style="width:100%;max-width:320px;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:12px;border:1px solid #d4af37;display:block;background:#000"><source src="./videos/destaque.mp4" type="video/mp4"></video>
+</div>
+</div>
+</div>
 
-<div class="band" id="precos"><section><div class="wrap">
-  <div class="sec-head">
-    <div class="eyebrow">Personalização completa</div>
-    <h2>Personalização <span class="grad">completa</span></h2>
-    <p>Todas as posições da estampa em um só pacote.</p>
-  </div>
-  <div class="combos">
-  <article class="combo star">
-    <span class="badge">★ Personalização completa</span>
-    <h3>Personalização completa</h3>
-    <div class="pics">
-      <figure><img src="img/completo-costas.jpg" alt="Kimono personalizado, vista das costas" loading="lazy"><figcaption>Costas</figcaption></figure>
-      <figure><img src="img/completo-frente.jpg" alt="Kimono personalizado, vista da frente" loading="lazy"><figcaption>Frente</figcaption></figure>
-    </div>
-    <ul class="ticks"><li>Nome e logo da equipe</li><li>Arte em alta definição</li><li>Frente e costas</li></ul>
-    <div class="foot"><div class="price grad"><small>R$</small>180,00<span class="frete">+ frete</span></div><button type="button" class="btn sm add" data-add="completa">Adicionar ao carrinho</button></div>
-  </article>
-    <article class="combo custom">
-      <span class="badge" style="background:var(--panel2);border:1px solid var(--line)">Arte customizada</span>
-      <h3>Sua arte, do seu jeito</h3>
-      <p style="color:var(--mut)">Tem um desenho, uma frase ou a logo da equipe? A gente cria e personaliza sob medida. Estampa em kimono, camisa, rash guard e roupas esportivas.</p>
-      <ul class="ticks"><li>Arte customizada e personalizada</li><li>Valor combinado conforme o projeto</li><li>Orçamento direto no WhatsApp</li></ul>
-      <div class="foot"><div class="price grad" style="font-size:2rem">Consulte</div><button type="button" class="btn sm add" data-add="arte">Adicionar ao carrinho</button></div>
-    </article>
-  </div>
-</div></section></div>
+<!-- Cestas -->
+<div id="cestas" style="background:#15110e;border-top:1px solid #2a221d;border-bottom:1px solid #2a221d">
+<div style="max-width:1200px;margin:0 auto;padding:88px 24px;box-sizing:border-box;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:640px">
+<div style="font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#d4af37">Nossas cestas</div>
+<h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:42px;line-height:1.15;text-wrap:balance">Escolha o presente e a gente cuida do resto</h2>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:24px;align-items:stretch">
 
-<div class="band" id="camisas"><section><div class="wrap shirts">
-  <div>
-    <div class="eyebrow">Camisas personalizadas</div>
-    <h2 style="font-size:clamp(2.6rem,5.6vw,4.6rem);font-weight:900;margin-top:1rem">Sua ideia <span class="grad">vira camisa</span></h2>
-    <p style="color:var(--mut);margin-top:1.2rem;max-width:44ch">Tecido confortável e resistente, estampa em alta definição e a arte do seu projeto: logo, nome ou desenho completo.</p>
-    <div class="uses">
-      <div class="use"><i></i><div><b>Eventos</b><span>Corrida, caminhada, torneios e festas</span></div></div>
-      <div class="use"><i></i><div><b>Equipes</b><span>Esportivas, empresariais, escolares e amadoras</span></div></div>
-      <div class="use"><i></i><div><b>Grupos de corrida</b><span>Treinos, desafios, provas e assessorias</span></div></div>
-    </div>
-    <div style="margin-top:2rem"><a class="btn" data-contact data-produto="Camisas personalizadas" href="#pedido">Fazer meu orçamento</a></div>
-  </div>
-  <img class="poster" src="img/camisas.jpg" alt="Camisas personalizadas para eventos, equipes e grupos de corrida" loading="lazy">
-</div></section></div>
+<div class="aem-card" style="flex:1 1 300px;min-width:0;background:#0e0c0b;border:1px solid #2a221d;border-radius:6px;overflow:hidden;display:flex;flex-direction:column">
+<img src="./assets/ddd0891e4e16e3671dabf1406d498613.jpg" alt="Cesta Romântica de vime com chocolates e balão Te amo" loading="lazy" style="width:100%;height:320px;object-fit:cover;object-position:center;display:block;border-bottom:1px solid #2a221d">
+<div style="padding:28px;display:flex;flex-direction:column;gap:14px;flex:1">
+<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:28px;font-weight:700">Cesta Romântica</h3>
+<p style="margin:0;color:#b9afa4;flex:1">Um presente cheio de carinho para surpreender quem você ama. Chame no WhatsApp e veja os itens.</p>
+<div data-price="romantica" style="font-family:'Playfair Display',Georgia,serif;font-size:34px;font-weight:700;color:#d4af37">R$ 150</div>
+<a data-pedir="romantica" href="https://wa.me/5521995851494?text=Ol%C3%A1!%20Quero%20pedir%20a%20Cesta%20Rom%C3%A2ntica%20(R%24%20150)." style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;background:#d4af37;color:#0e0c0b;font-weight:600;text-decoration:none;border-radius:4px">Pedir esta cesta</a>
+<button type="button" data-add="romantica" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:transparent;color:#d4af37;font-weight:600;border:1px solid #d4af37;border-radius:4px;font-size:15px;cursor:pointer">Adicionar ao carrinho</button>
+</div>
+</div>
 
-<section id="produtos"><div class="wrap">
-  <div class="sec-head">
-    <div class="eyebrow">Padronização e arte customizada</div>
-    <h2>Kimonos <span class="grad">sob medida</span></h2>
-    <p>Para o atleta, a equipe ou a academia. Cada pedido é único.</p>
-  </div>
-  <div class="prods">
-    <article class="prod">
-      <div class="stage poster"><img src="img/kimono-completo.jpg" alt="Kimono branco com nome, logo da equipe e @ personalizados nas costas" loading="lazy"></div>
-      <div class="pb"><h3>Personalização completa</h3><p>Nome, logo da equipe e @ nas costas. Seu kimono do seu jeito.</p>
-      <div class="price grad"><small>R$</small>180,00<span class="frete">+ frete</span></div>
-      <button type="button" class="btn sm add" data-add="completa">Adicionar ao carrinho</button></div>
-    </article>
-    <article class="prod">
-      <div class="stage poster"><img src="img/kimono-bra.jpg" alt="Atleta de kimono azul com nome, BRA e logo da equipe nas costas" loading="lazy"></div>
-      <div class="pb"><h3>Padronização BRA</h3><p>Seu nome e a sigla BRA nas costas. Ideal para equipes e academias.</p>
-      <div class="price grad"><small>R$</small>180,00<span class="frete">+ frete</span></div>
-      <button type="button" class="btn sm add" data-add="bra">Adicionar ao carrinho</button></div>
-    </article>
-    <article class="prod">
-      <div class="stage"><img src="img/kimono-dontgiveup.webp" alt="Kimono azul com desenho customizado estampado nas costas" loading="lazy"></div>
-      <div class="pb"><h3>Kimono personalizado anime</h3><p>Desenho customizado estampado nas costas.</p>
-      <div class="price grad"><small>R$</small>200,00</div>
-      <button type="button" class="btn sm add" data-add="kimono-anime">Adicionar ao carrinho</button></div>
-    </article>
-  </div>
-</div></section>
+<div class="aem-card" style="flex:1 1 300px;min-width:0;background:#0e0c0b;border:1px solid #d4af37;border-radius:6px;overflow:hidden;display:flex;flex-direction:column">
+<img src="./assets/4fd2639479fbf8feb7cc8d4dd08e7b72.jpg" alt="Cesta Premium preta e dourada com pão de mel, cookies, Look, Bis e Ferrero" loading="lazy" style="width:100%;height:320px;object-fit:cover;object-position:center;display:block;border-bottom:1px solid #2a221d">
+<div style="padding:28px;display:flex;flex-direction:column;gap:14px;flex:1">
+<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:28px;font-weight:700">Cesta Premium</h3>
+<p style="margin:0;color:#b9afa4;flex:1">Nossa cesta mais completa, para um presente ainda mais marcante. Chame no WhatsApp e veja os itens.</p>
+<div data-price="premium" style="font-family:'Playfair Display',Georgia,serif;font-size:34px;font-weight:700;color:#d4af37">R$ 220</div>
+<a data-pedir="premium" href="https://wa.me/5521995851494?text=Ol%C3%A1!%20Quero%20pedir%20a%20Cesta%20Premium%20(R%24%20220)." style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;background:#d4af37;color:#0e0c0b;font-weight:600;text-decoration:none;border-radius:4px">Pedir esta cesta</a>
+<button type="button" data-add="premium" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:transparent;color:#d4af37;font-weight:600;border:1px solid #d4af37;border-radius:4px;font-size:15px;cursor:pointer">Adicionar ao carrinho</button>
+</div>
+</div>
 
-<div class="band" id="treino"><section><div class="wrap">
-  <div class="sec-head">
-    <div class="eyebrow">Maromba Blessed</div>
-    <h2>Roupas para <span class="grad">treino</span></h2>
-    <p>Camisas oversized com a sua arte, feitas para a academia, o tatame e o dia a dia.</p>
-  </div>
-  <div class="gymtools"><button type="button" class="btn ghost sm" id="sizeBtn">Tabela de medidas</button></div>
-  <div class="prods gym">
-    <article class="prod">
-      <div class="stage"><img src="img/camisa-triangulo.webp" alt="Camisa oversized preta com arte Triângulo estampada nas costas" loading="lazy"></div>
-      <div class="pb"><h3>Camisa oversized Triângulo</h3><p>Arte customizada estampada nas costas.</p>
-      <div class="price grad"><small>R$</small>100,00</div>
-      <div class="sz-l">Tamanho</div><div class="sizes" role="radiogroup" aria-label="Tamanho"><button type="button" role="radio" aria-checked="false" data-size="P">P</button><button type="button" role="radio" aria-checked="false" data-size="M">M</button><button type="button" role="radio" aria-checked="false" data-size="G">G</button><button type="button" role="radio" aria-checked="false" data-size="GG">GG</button><button type="button" role="radio" aria-checked="false" data-size="XG">XG</button></div><button type="button" class="btn sm add" data-add="camisa-triangulo">Adicionar ao carrinho</button></div>
-    </article>
-    <article class="prod">
-      <div class="stage mock"><img src="img/camisa-anime-mockup.png" alt="Camisa oversized preta: símbolo no peito e arte em preto e branco nas costas" loading="lazy"></div>
-      <div class="pb"><h3>Camisa oversized anime</h3><p>Símbolo no peito e arte grande nas costas.</p>
-      <div class="price grad"><small>R$</small>100,00</div>
-      <div class="sz-l">Tamanho</div><div class="sizes" role="radiogroup" aria-label="Tamanho"><button type="button" role="radio" aria-checked="false" data-size="P">P</button><button type="button" role="radio" aria-checked="false" data-size="M">M</button><button type="button" role="radio" aria-checked="false" data-size="G">G</button><button type="button" role="radio" aria-checked="false" data-size="GG">GG</button><button type="button" role="radio" aria-checked="false" data-size="XG">XG</button></div><button type="button" class="btn sm add" data-add="camisa-anime">Adicionar ao carrinho</button></div>
-    </article>
-    <article class="prod">
-      <div class="stage uch"><img id="uMain" src="img/uchiha-modelo.jpg" alt="Modelo vestindo a camisa preta com símbolo Uchiha no peito e olhos vermelhos nas costas" loading="lazy"></div>
-      <div class="thumbs" role="group" aria-label="Fotos da camisa Uchiha">
-        <button type="button" class="th on" data-src="img/uchiha-modelo.jpg" data-alt="Modelo vestindo a camisa Uchiha, frente e costas"><img src="img/uchiha-modelo.jpg" alt="" loading="lazy"></button>
-        <button type="button" class="th" data-src="img/uchiha-mockup.jpg" data-alt="Camisa Uchiha preta, frente e costas"><img src="img/uchiha-mockup.jpg" alt="" loading="lazy"></button>
-        <button type="button" class="th" data-src="img/uchiha-torii.jpg" data-alt="Camisa Uchiha, frente e costas, em cenário japonês"><img src="img/uchiha-torii.jpg" alt="" loading="lazy"></button>
-        <button type="button" class="th" data-src="img/uchiha-costas.jpg" data-alt="Costas da camisa Uchiha com olhos vermelhos e símbolo"><img src="img/uchiha-costas.jpg" alt="" loading="lazy"></button>
-        <button type="button" class="th" data-src="img/uchiha-frente.jpg" data-alt="Frente da camisa Uchiha com símbolo no peito"><img src="img/uchiha-frente.jpg" alt="" loading="lazy"></button>
-      </div>
-      <div class="pb"><h3>Camisa anime Uchiha</h3><p>Símbolo no peito e arte nas costas.</p>
-      <div class="price grad"><small>R$</small>100,00</div>
-      <div class="sz-l">Tamanho</div><div class="sizes" role="radiogroup" aria-label="Tamanho"><button type="button" role="radio" aria-checked="false" data-size="P">P</button><button type="button" role="radio" aria-checked="false" data-size="M">M</button><button type="button" role="radio" aria-checked="false" data-size="G">G</button><button type="button" role="radio" aria-checked="false" data-size="GG">GG</button><button type="button" role="radio" aria-checked="false" data-size="XG">XG</button></div><button type="button" class="btn sm add" data-add="camisa-uchiha">Adicionar ao carrinho</button></div>
-    </article>
-  </div>
-</div></section></div>
+<div class="aem-card" style="flex:1 1 300px;min-width:0;background:#0e0c0b;border:1px solid #2a221d;border-radius:6px;overflow:hidden;display:flex;flex-direction:column">
+<img src="./assets/cafe-da-manha.jpg" alt="Cesta de Café da Manhã com frutas, flores, Ferrero Rocher, cookies e mini bolo" loading="lazy" style="width:100%;height:320px;object-fit:cover;object-position:center 78%;display:block;border-bottom:1px solid #2a221d">
+<div style="padding:28px;display:flex;flex-direction:column;gap:14px;flex:1">
+<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:28px;font-weight:700">Café da Manhã</h3>
+<span style="font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:#c8102e;color:#fff;padding:4px 10px;border-radius:3px">Novidade</span>
+</div>
+<p style="margin:0;color:#b9afa4;flex:1">Frutas frescas, chocolates, cookies e um mini bolo, com buquê de flores. Veja tudo o que vai na cesta logo abaixo.</p>
+<div data-price="cafe" style="font-family:'Playfair Display',Georgia,serif;font-size:34px;font-weight:700;color:#d4af37">R$ 250</div>
+<a data-pedir="cafe" href="https://wa.me/5521995851494?text=Ol%C3%A1!%20Quero%20pedir%20a%20Cesta%20de%20Caf%C3%A9%20da%20Manh%C3%A3%20(R%24%20250)." style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;background:#d4af37;color:#0e0c0b;font-weight:600;text-decoration:none;border-radius:4px">Pedir esta cesta</a>
+<button type="button" data-add="cafe" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:transparent;color:#d4af37;font-weight:600;border:1px solid #d4af37;border-radius:4px;font-size:15px;cursor:pointer">Adicionar ao carrinho</button>
+</div>
+</div>
 
-<section id="galeria"><div class="wrap">
-  <div class="sec-head">
-    <div class="eyebrow">Na prática</div>
-    <h2>Estampa que <span class="grad">aguenta o treino</span></h2>
-    <p>Imagens reais de kimonos produzidos pela Sublimission.</p>
-  </div>
-  <div class="gal">
-    <figure><img src="img/g1.jpg" alt="Detalhe da estampa em alta definição com triângulo e linhas finas" loading="lazy"><figcaption>Traço nítido</figcaption></figure>
-    <figure><img src="img/g2.jpg" alt="Papel de transferência sendo retirado do tecido, mostrando a estampa" loading="lazy"><figcaption>Da transferência ao tecido</figcaption></figure>
-    <figure><img src="img/g3.jpg" alt="Estampa preta e verde aparecendo sob o papel de transferência" loading="lazy"><figcaption>Cores que penetram</figcaption></figure>
-    <figure><img src="img/g4.jpg" alt="Logo da equipe estampado no kimono, acabamento final" loading="lazy"><figcaption>Acabamento final</figcaption></figure>
-  </div>
-</div></section>
+<div class="aem-card" style="flex:1 1 300px;min-width:0;background:#0e0c0b;border:1px solid #2a221d;border-radius:6px;overflow:hidden;display:flex;flex-direction:column">
+<img src="./assets/cesta-do-pai.jpg" alt="Cesta do Pai verde com cerveja, Ruffles e amendoim" loading="lazy" style="width:100%;height:320px;object-fit:cover;object-position:center;display:block;border-bottom:1px solid #2a221d">
+<div style="padding:28px;display:flex;flex-direction:column;gap:14px;flex:1">
+<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:28px;font-weight:700">Cesta do Pai</h3>
+<p style="margin:0;color:#b9afa4;flex:1">Cerveja gelada e petiscos numa cestinha verde, para presentear o pai do jeito que ele gosta. Os itens podem variar.</p>
+<div data-price="pai" style="font-family:'Playfair Display',Georgia,serif;font-size:34px;font-weight:700;color:#d4af37">R$ 100</div>
+<a data-pedir="pai" href="https://wa.me/5521995851494?text=Ol%C3%A1!%20Quero%20pedir%20a%20Cesta%20do%20Pai%20(R%24%20100)." style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;background:#d4af37;color:#0e0c0b;font-weight:600;text-decoration:none;border-radius:4px">Pedir esta cesta</a>
+<button type="button" data-add="pai" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:transparent;color:#d4af37;font-weight:600;border:1px solid #d4af37;border-radius:4px;font-size:15px;cursor:pointer">Adicionar ao carrinho</button>
+</div>
+</div>
 
-<div class="band" id="como"><section><div class="wrap">
-  <div class="sec-head">
-    <div class="eyebrow">Como funciona</div>
-    <h2>Do pedido ao <span class="grad">tatame</span></h2>
-  </div>
-  <div class="steps">
-    <div class="step"><h3>Escolha</h3><p>Defina o produto e como quer a sua estampa.</p></div>
-    <div class="step"><h3>Envie sua arte</h3><p>Mande a arte em PNG vetorizado. Se não tiver, a gente vetoriza por R$ 40 adicionais.</p></div>
-    <div class="step"><h3>Aprove</h3><p>Você confere o layout antes de produzir. Só seguimos com o seu OK.</p></div>
-    <div class="step"><h3>Receba</h3><p>Produção e entrega em até 15 dias, com materiais e estampas de alta durabilidade.</p></div>
-  </div>
-</div></section></div>
+<div class="aem-card" style="flex:1 1 300px;min-width:0;background:#0e0c0b;border:1px solid #2a221d;border-radius:6px;overflow:hidden;display:flex;flex-direction:column">
+<div style="position:relative;border-bottom:1px solid #2a221d"><img src="./assets/desculpa-amor.jpg" alt="Buquê de rosas vermelhas com uma caixa de Ferrero Rocher" loading="lazy" style="width:100%;height:320px;object-fit:cover;object-position:center;display:block"><span style="position:absolute;left:10px;bottom:10px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:rgba(14,12,11,.78);color:#f3ece3;padding:4px 8px;border-radius:3px">Imagem ilustrativa</span></div>
+<div style="padding:28px;display:flex;flex-direction:column;gap:14px;flex:1">
+<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:28px;font-weight:700">Cesta Desculpa, Amor</h3>
+<p style="margin:0;color:#b9afa4;flex:1">Buquê de rosas vermelhas e uma caixa de Ferrero Rocher. Para abrir a conversa com muito carinho.</p>
+<div data-price="desculpa" style="font-family:'Playfair Display',Georgia,serif;font-size:34px;font-weight:700;color:#d4af37">R$ 120</div>
+<a data-pedir="desculpa" href="https://wa.me/5521995851494?text=Ol%C3%A1!%20Quero%20pedir%20a%20Cesta%20Desculpa%2C%20Amor%20(R%24%20120)." style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;background:#d4af37;color:#0e0c0b;font-weight:600;text-decoration:none;border-radius:4px">Pedir esta cesta</a>
+<button type="button" data-add="desculpa" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:transparent;color:#d4af37;font-weight:600;border:1px solid #d4af37;border-radius:4px;font-size:15px;cursor:pointer">Adicionar ao carrinho</button>
+</div>
+</div>
 
-<section><div class="wrap">
-  <div class="diffs">
-    <div class="diff"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 7.6-8 9-4.8-1.4-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><h3>Qualidade premium</h3><p>Materiais e estampas de alta durabilidade.</p></div>
-    <div class="diff"><svg viewBox="0 0 24 24"><path d="M13 2L5 14h6l-1 8 8-12h-6z"/></svg><h3>Entrega rápida</h3><p>Prazos ágeis e rigorosamente cumpridos.</p></div>
-    <div class="diff"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><h3>Design exclusivo</h3><p>Personalização autêntica com a sua identidade.</p></div>
-    <div class="diff"><svg viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0116 0v2"/><rect x="3" y="14" width="4" height="6" rx="1"/><rect x="17" y="14" width="4" height="6" rx="1"/><path d="M19 20c0 1.5-2 2-5 2"/></svg><h3>Atendimento</h3><p>Suporte dedicado e personalizado do início ao fim.</p></div>
-  </div>
-</div></section>
+<div class="aem-card" style="flex:1 1 300px;min-width:0;background:#0e0c0b;border:1px solid #2a221d;border-radius:6px;overflow:hidden;display:flex;flex-direction:column">
+<img src="./assets/natal-espumante.jpg" alt="Cesta Premium com espumante, uvas, Ferrero Rocher e Nutella B-ready" loading="lazy" style="width:100%;height:320px;object-fit:cover;object-position:center;display:block;border-bottom:1px solid #2a221d">
+<div style="padding:28px;display:flex;flex-direction:column;gap:14px;flex:1">
+<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:28px;font-weight:700">Premium com Espumante</h3>
+<span style="font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:#c8102e;color:#fff;padding:4px 10px;border-radius:3px">Natal</span>
+</div>
+<p style="margin:0;color:#b9afa4;flex:1">Espumante, uvas, Ferrero Rocher e Nutella B-ready numa cesta com laço de cetim. Rótulos e itens mediante disponibilidade de estoque. Venda de bebida alcoólica apenas para maiores de 18 anos.</p>
+<div data-price="espumante" style="font-family:'Playfair Display',Georgia,serif;font-size:34px;font-weight:700;color:#d4af37">R$ 200</div>
+<a data-pedir="espumante" href="https://wa.me/5521995851494?text=Ol%C3%A1!%20Quero%20pedir%20a%20cesta%20(R%24%20200)." style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;background:#d4af37;color:#0e0c0b;font-weight:600;text-decoration:none;border-radius:4px">Pedir esta cesta</a>
+<button type="button" data-add="espumante" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:transparent;color:#d4af37;font-weight:600;border:1px solid #d4af37;border-radius:4px;font-size:15px;cursor:pointer">Adicionar ao carrinho</button>
+</div>
+</div>
 
-<section id="info"><div class="wrap">
-  <div class="sec-head">
-    <div class="eyebrow">Informações do pedido</div>
-    <h2>Tudo claro <span class="grad">antes de pedir</span></h2>
-  </div>
-  <div class="infos">
-    <div class="inf"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><h3>Prazo</h3><p><b>15 dias</b> de produção e entrega.</p></div>
-    <div class="inf"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg><h3>Pagamento</h3><p>Dinheiro, cartão ou Pix.</p></div>
-    <div class="inf"><svg viewBox="0 0 24 24"><path d="M12 3l7 4v5c0 4.2-2.8 7.2-7 9-4.2-1.8-7-4.8-7-9V7z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg><h3>Garantia</h3><p><b>3 meses</b> de garantia no produto.</p></div>
-    <div class="inf"><svg viewBox="0 0 24 24"><path d="M5 4h10l4 4v12H5z"/><path d="M15 4v4h4M9 13h6M9 16h4"/></svg><h3>Sua arte</h3><p>Envie em <b>PNG vetorizado</b>. Sem arte pronta? Vetorizamos por <b>R$ 40</b> adicionais.</p></div>
-  </div>
-  <div class="care">
-    <h3>Cuidados com o produto</h3>
-    <ul class="ticks"><li>Não lave o produto nas primeiras 24 horas.</li><li>Não deixe o kimono secar ao sol.</li></ul>
-  </div>
-</div></section>
+<div class="aem-card" style="flex:1 1 300px;min-width:0;background:#0e0c0b;border:1px solid #2a221d;border-radius:6px;overflow:hidden;display:flex;flex-direction:column">
+<img src="./assets/natal-vinho.jpg" alt="Cesta Premium com vinho tinto, chocolates Lindt e Ferrero Rocher" loading="lazy" style="width:100%;height:320px;object-fit:cover;object-position:center;display:block;border-bottom:1px solid #2a221d">
+<div style="padding:28px;display:flex;flex-direction:column;gap:14px;flex:1">
+<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:28px;font-weight:700">Premium com Vinho</h3>
+<span style="font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:#c8102e;color:#fff;padding:4px 10px;border-radius:3px">Natal</span>
+</div>
+<p style="margin:0;color:#b9afa4;flex:1">Vinho tinto, chocolates Lindt e Ferrero Rocher numa caixa com laço vermelho. Rótulos e itens mediante disponibilidade de estoque. Venda de bebida alcoólica apenas para maiores de 18 anos.</p>
+<div data-price="vinho" style="font-family:'Playfair Display',Georgia,serif;font-size:34px;font-weight:700;color:#d4af37">R$ 200</div>
+<a data-pedir="vinho" href="https://wa.me/5521995851494?text=Ol%C3%A1!%20Quero%20pedir%20a%20cesta%20(R%24%20200)." style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;background:#d4af37;color:#0e0c0b;font-weight:600;text-decoration:none;border-radius:4px">Pedir esta cesta</a>
+<button type="button" data-add="vinho" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:transparent;color:#d4af37;font-weight:600;border:1px solid #d4af37;border-radius:4px;font-size:15px;cursor:pointer">Adicionar ao carrinho</button>
+</div>
+</div>
 
-<div class="band" id="pedido"><section><div class="wrap">
-  <div class="sec-head">
-    <div class="eyebrow">Seu carrinho</div>
-    <h2>Adicione, some e <span class="grad">envie tudo no WhatsApp</span></h2>
-    <p>Só aparecem aqui os produtos que você escolheu. Confira o total e mande o pedido de uma vez.</p>
-  </div>
-  <form id="f" class="order" novalidate>
-    <div class="steps-f">
-      <fieldset>
-        <legend><span class="n">1</span>Sua arte</legend>
-        <div class="seg">
-          <label><input type="radio" name="arte" value="Já tenho a arte em PNG vetorizado" checked><span>Tenho PNG vetorizado</span></label>
-          <label><input type="radio" name="arte" value="Preciso vetorizar a arte (+ R$ 40)" data-extra="40"><span>Preciso vetorizar <small>+ R$ 40</small></span></label>
-          <label><input type="radio" name="arte" value="Ainda não tenho a arte"><span>Ainda não tenho</span></label>
-        </div>
-      </fieldset>
-      <fieldset>
-        <legend><span class="n">2</span>Detalhes <small>(opcional)</small></legend>
-        <div class="two">
-          <label for="nome">Seu nome<input id="nome" autocomplete="name" placeholder="Como você se chama"></label>
-          <label for="equipe">Equipe ou academia<input id="equipe" placeholder="Opcional"></label>
-        </div>
-        <label for="obs" style="margin-top:1rem">Observações<textarea id="obs" placeholder="Cores, posições da estampa, tamanhos, data do evento..."></textarea></label>
-      </fieldset>
-    </div>
+</div>
+</div>
+</div>
 
-    <aside class="sum" aria-live="polite">
-      <h3>Carrinho <span class="cnt2" id="cnt2">0</span></h3>
-      <ul class="lines" id="lines"></ul>
-      <p class="empty" id="empty"><span class="elinks"><a href="#produtos">Ver kimonos</a><a href="#treino">Ver camisas</a></span>Seu carrinho está vazio. Toque em “Adicionar ao carrinho” nos produtos do site e eles aparecem aqui.</p>
-      <dl>
-        <div id="s-vet-row" hidden><dt>Vetorização</dt><dd>R$ 40,00</dd></div>
-        <div><dt>Prazo</dt><dd>Até 15 dias</dd></div>
-      </dl>
-      <div class="total"><span>Total estimado</span><strong id="s-total" class="grad">R$ 0,00</strong><small id="s-note">+ frete. Valor final confirmado no WhatsApp.</small></div>
-      <a class="btn" id="send" href="#" target="_blank" rel="noopener" aria-disabled="true">Enviar pedido no WhatsApp</a>
-      <button class="btn ghost sm" type="button" id="copy">Copiar mensagem</button>
-      <button class="clear" type="button" id="clear">Esvaziar carrinho</button>
-      <details><summary>Ver mensagem</summary><textarea id="msg" readonly aria-label="Mensagem que será enviada"></textarea></details>
-      <p class="note">Pagamento em dinheiro, cartão ou Pix.</p>
-    </aside>
-  </form>
-</div></section></div>
-</main>
+<!-- Galeria -->
+<div style="background:#0e0c0b">
+<div style="max-width:1200px;margin:0 auto;padding:88px 24px 0;box-sizing:border-box;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:640px">
+<div style="font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#d4af37">Galeria</div>
+<h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:42px;line-height:1.15;text-wrap:balance">Cestas montadas por nós</h2>
+<p style="margin:0;color:#b9afa4">Cada cesta é montada à mão, com balão de coração, laço e muito carinho. Os itens podem variar.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<img src="./assets/ddd0891e4e16e3671dabf1406d498613.jpg" alt="Cesta de vime com ursinho, chocolates e balão Te amo" style="flex:1 1 240px;min-width:0;width:100%;max-width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px;border:1px solid #2a221d">
+<img src="./assets/3da49806668d4de2b007fd6d01014b90.jpg" alt="Caixa vermelha Com Amor com Ferrero Rocher, Nutella, Look, Bis, cookies e balão de coração" style="flex:1 1 240px;min-width:0;width:100%;max-width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px;border:1px solid #2a221d">
+<img src="./assets/4fd2639479fbf8feb7cc8d4dd08e7b72.jpg" alt="Cesta preta e dourada com pão de mel, cookies, Look, Bis, Ferrero e balão Te amo" style="flex:1 1 240px;min-width:0;width:100%;max-width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px;border:1px solid #2a221d">
+<img src="./assets/1b00ce5d181f45bc698a2897503c3aea.jpg" alt="Cesta vermelha com laço de corações, Ferrero Rocher, Look, Nutella e balão" style="flex:1 1 240px;min-width:0;width:100%;max-width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px;border:1px solid #2a221d">
+<img src="./assets/caixa-com-amor-coracao.jpg" alt="Caixa vermelha Com Amor com Nescau, Ferrero Rocher, Nutella, Bis e almofada Te amo" loading="lazy" style="flex:1 1 240px;min-width:0;width:100%;max-width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px;border:1px solid #2a221d">
+<img src="./assets/caixa-com-amor-flores.jpg" alt="Caixa Com Amor embalada com balão de coração roxo e buquê de flores amarelas" loading="lazy" style="flex:1 1 240px;min-width:0;width:100%;max-width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px;border:1px solid #2a221d">
+</div>
+</div>
+</div>
 
-<section class="quote" aria-label="Frase"><div class="wrap">
-  <svg class="qmark" viewBox="0 0 48 36" aria-hidden="true"><path d="M0 36V19C0 8 6 1 17 0l2 5c-6 1.5-9 5-9.5 10H19v21zm27 0V19C27 8 33 1 44 0l2 5c-6 1.5-9 5-9.5 10H46v21z"/></svg>
-  <blockquote><p>Ideias são sonhos que podem <span class="grad">mudar o mundo.</span></p><cite>Richard Bryan</cite></blockquote>
-</div></section>
+<!-- Ocasiões -->
+<div style="background:#0e0c0b">
+<div style="max-width:1200px;margin:0 auto;padding:88px 24px;box-sizing:border-box;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:640px">
+<div style="font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#d4af37">Por ocasião</div>
+<h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:42px;line-height:1.15;text-wrap:balance">Qual é o momento?</h2>
+<p style="margin:0;color:#b9afa4">Conte a ocasião e a gente indica a cesta certa para o seu orçamento.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<div style="flex:1 1 240px;min-width:0;padding:28px;border:1px solid #2a221d;border-radius:6px;background:#15110e;display:flex;flex-direction:column;gap:12px">
+<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:24px">Aniversário</h3>
+<p style="margin:0;color:#b9afa4;flex:1">Chegar de surpresa no dia certo faz a diferença.</p>
+<a href="https://wa.me/5521995851494?text=Ol%C3%A1!%20Quero%20uma%20cesta%20para%20anivers%C3%A1rio." style="display:inline-flex;align-items:center;min-height:44px;color:#d4af37;font-weight:600;text-decoration:none">Pedir para aniversário</a>
+</div>
+<div style="flex:1 1 240px;min-width:0;padding:28px;border:1px solid #2a221d;border-radius:6px;background:#15110e;display:flex;flex-direction:column;gap:12px">
+<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:24px">Dia dos Namorados</h3>
+<p style="margin:0;color:#b9afa4;flex:1">Rosas, chocolate e um gesto que diz tudo.</p>
+<a href="https://wa.me/5521995851494?text=Ol%C3%A1!%20Quero%20uma%20cesta%20para%20o%20Dia%20dos%20Namorados." style="display:inline-flex;align-items:center;min-height:44px;color:#d4af37;font-weight:600;text-decoration:none">Pedir para namorados</a>
+</div>
+<div style="flex:1 1 240px;min-width:0;padding:28px;border:1px solid #2a221d;border-radius:6px;background:#15110e;display:flex;flex-direction:column;gap:12px">
+<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:24px">Pedido de desculpas</h3>
+<p style="margin:0;color:#b9afa4;flex:1">Às vezes um presente abre a conversa.</p>
+<a href="https://wa.me/5521995851494?text=Ol%C3%A1!%20Quero%20uma%20cesta%20para%20pedir%20desculpas." style="display:inline-flex;align-items:center;min-height:44px;color:#d4af37;font-weight:600;text-decoration:none">Pedir para desculpas</a>
+</div>
+<div style="flex:1 1 240px;min-width:0;padding:28px;border:1px solid #2a221d;border-radius:6px;background:#15110e;display:flex;flex-direction:column;gap:12px">
+<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:24px">Natal</h3>
+<p style="margin:0;color:#b9afa4;flex:1">Presente de fim de ano entregue na porta de quem você ama.</p>
+<a href="https://wa.me/5521995851494?text=Ol%C3%A1!%20Quero%20uma%20cesta%20para%20o%20Natal." style="display:inline-flex;align-items:center;min-height:44px;color:#d4af37;font-weight:600;text-decoration:none">Pedir para o Natal</a>
+</div>
+</div>
+</div>
+</div>
 
-<footer>
-  <div class="wrap fgrid">
-    <div class="fbrand">
-      <img src="img/logo-h.jpg" alt="Sublimission" width="112" height="56">
-      <p class="slogan">Sua marca. Sua história. Seu legado.</p>
-      <p class="fdesc">Sublimação e personalizados para kimonos, camisas e equipes.</p>
-    </div>
-    <nav class="fnav" aria-label="Rodapé">
-      <h4>Navegue</h4>
-      <a href="#servicos">Serviços</a><a href="#precos">Personalização completa</a><a href="#produtos">Produtos</a><a href="#treino">Roupas para treino</a><a href="#info">Informações do pedido</a>
-    </nav>
-    <div class="fcontact">
-      <h4>Fale com a gente</h4>
-      <a class="fbtn" data-wa="Olá, Sublimission!" href="#pedido"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 00-7.8 13.5L3 21l4.7-1.2A9 9 0 1012 3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .7a4 4 0 01-2-2l.7-1-1-2z"/></svg><span>WhatsApp<small>(21) 99585-1494</small></span></a>
-      <a class="fbtn" href="https://www.instagram.com/sublimission_/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".8"/></svg><span>Instagram<small>@sublimission_</small></span></a>
-    </div>
-    <div class="fbottom">
-      <ul class="fchips"><li>Pix, cartão ou dinheiro</li><li>Garantia de 3 meses</li><li>Produção em 15 dias</li></ul>
-      <small>© Sublimission. Sublimação e personalizados.</small>
-    </div>
-  </div>
-</footer>
+<!-- O que vai no café da manhã -->
+<div style="background:#0e0c0b;border-top:1px solid #2a221d">
+<div style="max-width:1200px;margin:0 auto;padding:88px 24px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start">
+<div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:16px">
+<div style="font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#d4af37">Novidade</div>
+<h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:42px;line-height:1.15;text-wrap:balance">O que vai na Cesta de Café da Manhã</h2>
+<p style="margin:0;color:#b9afa4;max-width:460px">Uma manhã especial para quem você ama, do primeiro gole de café ao último pedaço de bolo.</p>
+</div>
+<div style="flex:1 1 380px;min-width:0;display:flex;flex-wrap:wrap;gap:12px">
+<div style="flex:1 1 220px;min-width:0;padding:16px 20px;border:1px solid #2a221d;border-radius:6px;background:#15110e">Pequeno buquê de flores</div>
+<div style="flex:1 1 220px;min-width:0;padding:16px 20px;border:1px solid #2a221d;border-radius:6px;background:#15110e">Frutas frescas</div>
+<div style="flex:1 1 220px;min-width:0;padding:16px 20px;border:1px solid #2a221d;border-radius:6px;background:#15110e">Ferrero Rocher</div>
+<div style="flex:1 1 220px;min-width:0;padding:16px 20px;border:1px solid #2a221d;border-radius:6px;background:#15110e">Bis</div>
+<div style="flex:1 1 220px;min-width:0;padding:16px 20px;border:1px solid #2a221d;border-radius:6px;background:#15110e">Serenata de Amor</div>
+<div style="flex:1 1 220px;min-width:0;padding:16px 20px;border:1px solid #2a221d;border-radius:6px;background:#15110e">Cookies Bauducco</div>
+<div style="flex:1 1 220px;min-width:0;padding:16px 20px;border:1px solid #2a221d;border-radius:6px;background:#15110e">Pão de mel</div>
+<div style="flex:1 1 220px;min-width:0;padding:16px 20px;border:1px solid #2a221d;border-radius:6px;background:#15110e">Biscoito Look chocolate</div>
+<div style="flex:1 1 100%;min-width:0;padding:16px 20px;border:1px solid #d4af37;border-radius:6px;background:#15110e">Mini bolo de chocolate com cobertura</div>
+</div>
+</div>
+</div>
 
-<div class="fab"><a class="btn sm cartlink" href="#pedido">Carrinho<span class="cnt" hidden>0</span><span class="ftot" hidden></span></a></div>
-<div class="toast" id="toast" role="status" aria-live="polite" hidden><span id="toastMsg"></span> <a href="#pedido" id="toastLink">Ver carrinho</a></div>
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Tabela de medidas" hidden><div class="mbox"><button type="button" class="mclose" id="mclose" aria-label="Fechar">×</button><img src="img/tabela-medidas.jpg" alt="Tabela de medidas da camiseta oversized: P, M, G e GG" width="447" height="447"></div></div>
+<!-- Entrega -->
+<div style="background:#15110e;border-top:1px solid #2a221d;border-bottom:1px solid #2a221d">
+<div style="max-width:1200px;margin:0 auto;padding:88px 24px;box-sizing:border-box;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:640px">
+<div style="font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#d4af37">Entrega</div>
+<h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:42px;line-height:1.15;text-wrap:balance">Chega de moto, chega rápido, chega com emoção</h2>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:24px">
+<div style="flex:1 1 280px;min-width:0;display:flex;flex-direction:column;gap:10px;padding-top:20px;border-top:3px solid #c8102e">
+<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:24px">Todo o Rio de Janeiro</h3>
+<p style="margin:0;color:#b9afa4">Entregamos de moto em toda a cidade, com a cesta cuidada do começo ao fim.</p>
+</div>
+<div style="flex:1 1 280px;min-width:0;display:flex;flex-direction:column;gap:10px;padding-top:20px;border-top:3px solid #d4af37">
+<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:24px">Frete ao finalizar</h3>
+<p style="margin:0;color:#b9afa4">O frete aparece ao finalizar o pedido, conforme a região da entrega.</p>
+</div>
+<div style="flex:1 1 280px;min-width:0;display:flex;flex-direction:column;gap:10px;padding-top:20px;border-top:3px solid #c8102e">
+<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:24px">Vídeo da emoção</h3>
+<p style="margin:0;color:#b9afa4">Se você quiser, registramos em vídeo o momento em que a pessoa recebe o presente.</p>
+</div>
+</div>
+<img src="./assets/abe30366efbc1e1fb54b207a39da1ef8.jpg" alt="Entregador da Amor em Movimento entregando uma cesta de rosas, ursinho e chocolates a uma cliente emocionada" style="width:100%;max-width:560px;height:auto;border-radius:6px;border:1px solid #2a221d;display:block">
+</div>
+</div>
 
-<script>
-// Para ligar o WhatsApp, coloque o número com DDI e DDD, só dígitos. Ex.: "5521999999999"
-var WHATSAPP = "5521995851494";
-var IG_USER = "sublimission_";
+<!-- Como pedir -->
+<div style="background:#0e0c0b">
+<div style="max-width:1200px;margin:0 auto;padding:88px 24px;box-sizing:border-box;display:flex;flex-direction:column;gap:48px">
+<h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:42px;line-height:1.15;text-wrap:balance;max-width:640px">Como pedir</h2>
+<div style="display:flex;flex-wrap:wrap;gap:32px">
+<div style="flex:1 1 280px;min-width:0;display:flex;gap:20px">
+<div style="flex:none;width:48px;height:48px;border-radius:50%;border:1px solid #d4af37;color:#d4af37;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',Georgia,serif;font-size:22px;font-weight:700">1</div>
+<div><h3 style="margin:0 0 6px;font-size:19px;font-weight:600">Escolha a cesta</h3><p style="margin:0;color:#b9afa4">Romântica, Premium, Café da Manhã ou do Pai.</p></div>
+</div>
+<div style="flex:1 1 280px;min-width:0;display:flex;gap:20px">
+<div style="flex:none;width:48px;height:48px;border-radius:50%;border:1px solid #d4af37;color:#d4af37;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',Georgia,serif;font-size:22px;font-weight:700">2</div>
+<div><h3 style="margin:0 0 6px;font-size:19px;font-weight:600">Chame no WhatsApp</h3><p style="margin:0;color:#b9afa4">Informe o endereço, a data e a mensagem do cartão.</p></div>
+</div>
+<div style="flex:1 1 280px;min-width:0;display:flex;gap:20px">
+<div style="flex:none;width:48px;height:48px;border-radius:50%;border:1px solid #d4af37;color:#d4af37;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',Georgia,serif;font-size:22px;font-weight:700">3</div>
+<div><h3 style="margin:0 0 6px;font-size:19px;font-weight:600">Receba na hora combinada</h3><p style="margin:0;color:#b9afa4">A moto leva o presente até a porta.</p></div>
+</div>
+</div>
+</div>
+</div>
 
-(function(){
-  var $ = function(id){return document.getElementById(id)};
-  var v = $("reel"), pb = $("pauseBtn");
-  pb.addEventListener("click", function(){
-    if (v.paused){ v.play(); pb.textContent="❚❚"; pb.setAttribute("aria-label","Pausar vídeo"); }
-    else { v.pause(); pb.textContent="▶"; pb.setAttribute("aria-label","Reproduzir vídeo"); }
-  });
-  if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches){ v.removeAttribute("autoplay"); v.pause(); pb.textContent="▶"; }
+<!-- Depoimentos e dúvidas -->
+<div style="background:#15110e;border-top:1px solid #2a221d;border-bottom:1px solid #2a221d">
+<div style="max-width:1200px;margin:0 auto;padding:88px 24px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start">
+<div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:24px;max-width:720px">
+<h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:36px;line-height:1.15;text-wrap:balance">Dúvidas frequentes</h2>
+<div style="display:flex;flex-direction:column;gap:6px;padding-bottom:20px;border-bottom:1px solid #2a221d">
+<h3 style="margin:0;font-size:18px;font-weight:600">Vocês entregam no meu bairro?</h3>
+<p style="margin:0;color:#b9afa4">Entregamos de moto em todo o Rio de Janeiro. O frete aparece ao finalizar o pedido, conforme a região da entrega.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px;padding-bottom:20px;border-bottom:1px solid #2a221d">
+<h3 style="margin:0;font-size:18px;font-weight:600">Posso acompanhar a entrega?</h3>
+<p style="margin:0;color:#b9afa4">Você combina tudo pelo WhatsApp e, se quiser, registramos em vídeo a emoção de quem recebe.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<h3 style="margin:0;font-size:18px;font-weight:600">Como posso pagar?</h3>
+<p style="margin:0;color:#b9afa4">Por enquanto aceitamos dinheiro ou Pix. Combinamos tudo pelo WhatsApp na hora do pedido.</p>
+</div>
+</div>
+</div>
+</div>
 
-  // botões de orçamento abrem o WhatsApp direto
-  document.querySelectorAll("[data-contact]").forEach(function(a){
-    var p = a.getAttribute("data-produto");
-    var m = "Olá, Sublimission! Quero fazer um orçamento" + (p ? " de: " + p : "") + ".";
-    a.href = WHATSAPP ? "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(m) : "https://ig.me/m/" + IG_USER;
-    a.target = "_blank"; a.rel = "noopener";
-  });
-  // (formulário continua disponível para detalhar o pedido)
-  document.querySelectorAll("[data-wa]").forEach(function(a){
-    a.href = WHATSAPP ? "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(a.getAttribute("data-wa")) : "https://ig.me/m/" + IG_USER;
-    a.target = "_blank"; a.rel = "noopener";
-  });
+<!-- Chamada final e rodapé -->
+<div style="background:#c8102e;color:#fff">
+<div style="max-width:1200px;margin:0 auto;padding:64px 24px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
+<div style="flex:1 1 360px;min-width:0">
+<h2 style="margin:0 0 8px;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:36px;line-height:1.15;text-wrap:balance">Quem você quer surpreender hoje?</h2>
+<p style="margin:0;font-size:18px">Fale com a gente e monte o presente ideal.</p>
+</div>
+<a href="https://wa.me/5521995851494?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido%20na%20Amor%20em%20Movimento." style="display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 32px;background:#0e0c0b;color:#d4af37;font-weight:600;text-decoration:none;border-radius:4px;border:1px solid #d4af37">Pedir pelo WhatsApp</a>
+</div>
+</div>
+<div style="background:#0a0807">
+<div style="max-width:1200px;margin:0 auto;padding:32px 24px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;font-size:15px;color:#b9afa4">
+<div>Amor em Movimento · Rio de Janeiro · WhatsApp (21) 99585-1494</div>
+<a href="https://www.instagram.com/amoremovimento.rj/" style="display:inline-flex;align-items:center;min-height:44px;color:#d4af37;text-decoration:none">Instagram @amoremovimento.rj</a>
+</div>
+</div>
 
-  var CATALOG = [
-    {id:"completa", name:"Personalização completa", desc:"Nome, logo e arte no kimono", price:180},
-    {id:"bra", name:"Padronização BRA", desc:"Nome e BRA nas costas", price:180},
-    {id:"camisa-triangulo", name:"Camisa oversized Triângulo", desc:"Arte nas costas", price:100},
-    {id:"camisa-anime", name:"Camisa oversized anime", desc:"Símbolo no peito e arte nas costas", price:100},
-    {id:"camisa-uchiha", name:"Camisa anime Uchiha", desc:"Símbolo no peito e arte nas costas", price:100},
-    {id:"kimono-anime", name:"Kimono personalizado anime", desc:"Desenho nas costas", price:200},
-    {id:"arte", name:"Arte customizada", desc:"Do seu jeito", price:null}
-  ];
-  var BY = {}; CATALOG.forEach(function(p){ BY[p.id]=p; });
-  function pid(k){ return k.split("|")[0]; }
-  function psz(k){ return k.split("|")[1]||""; }
-  function label(k){ return BY[pid(k)].name + (psz(k) ? " (" + psz(k) + ")" : ""); }
-  function keys(){ var o=[]; CATALOG.forEach(function(p){ Object.keys(cart).filter(function(k){return pid(k)===p.id;}).sort().forEach(function(k){o.push(k);}); }); return o; }
-  var cart = {};
-  try { var saved = JSON.parse(localStorage.getItem("sm-cart")||"{}"); Object.keys(saved).forEach(function(k){ if (BY[pid(k)] && saved[k]>0) cart[k]=Math.min(99,saved[k]|0); }); } catch(_){}
-  function save(){ try{ localStorage.setItem("sm-cart", JSON.stringify(cart)); }catch(_){} }
-  function money(n){return "R$ " + n.toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2})}
-  function esc(t){var d=document.createElement("div");d.textContent=t;return d.innerHTML}
-  function count(){ var n=0; for (var k in cart) n+=cart[k]; return n; }
-  function art(){ return document.querySelector('input[name="arte"]:checked'); }
-  function totals(){
-    var sum=0, unpriced=false;
-    for (var k in cart){ var p=BY[pid(k)]; if (p.price==null) unpriced=true; else sum += p.price*cart[k]; }
-    var extra = count()>0 ? +(art().getAttribute("data-extra")||0) : 0;
-    return {sum:sum, extra:extra, total:sum+extra, unpriced:unpriced};
-  }
-  function build(){
-    var l=["Olá, Sublimission! Quero fazer um pedido:",""];
-    keys().forEach(function(k){ var p=BY[pid(k)], q=cart[k];
-      l.push("• " + q + "x " + label(k) + " — " + (p.price==null ? "a consultar" : money(p.price*q))); });
-    l.push("");
-    l.push("Arte: " + art().value);
-    var t=totals();
-    if (t.sum>0 || t.extra>0) l.push("Total estimado: " + money(t.total) + " + frete" + (t.unpriced ? " (itens a consultar não incluídos)" : ""));
-    if ($("nome").value.trim()) l.push("Nome: " + $("nome").value.trim());
-    if ($("equipe").value.trim()) l.push("Equipe/academia: " + $("equipe").value.trim());
-    if ($("obs").value.trim()) l.push("Observações: " + $("obs").value.trim());
-    return l.join("\n");
-  }
-  function render(){
-    var n=count(), t=totals();
-    var h="";
-    keys().forEach(function(k){ var p=BY[pid(k)], q=cart[k], nm=esc(p.name), sz=psz(k);
-      h += '<li class="line"><div class="nm">'+nm+(sz?' <span class="sz">· Tam. '+esc(sz)+'</span>':'')+'</div><div class="pr">'+(p.price==null?'Consultar':money(p.price*q))+'</div>'+
-           '<div class="ctl"><button type="button" data-dec="'+esc(k)+'" aria-label="Diminuir '+nm+'">−</button><span>'+q+'</span><button type="button" data-inc="'+esc(k)+'" aria-label="Aumentar '+nm+'">+</button><button type="button" class="rm" data-rm="'+esc(k)+'">remover</button></div></li>'; });
-    $("lines").innerHTML=h; $("empty").hidden = n>0;
-    $("cnt2").textContent=n; $("s-vet-row").hidden = !t.extra;
-    $("s-total").textContent = money(t.total);
-    $("s-note").textContent = n===0 ? "+ frete. Valor final confirmado no WhatsApp." : (t.unpriced ? "+ frete. Itens “a consultar” não entram na soma." : "+ frete. Valor final confirmado no WhatsApp.");
-    document.querySelectorAll(".cartlink").forEach(function(a){
-      var c=a.querySelector(".cnt"), f=a.querySelector(".ftot");
-      c.hidden = n===0; c.textContent=n;
-      if (f){ f.hidden = !(n>0 && (t.sum>0)); f.textContent = money(t.total); }
-    });
-    var m=build(); $("msg").value=m;
-    var s=$("send");
-    if (n===0){ s.setAttribute("aria-disabled","true"); s.href="#pedido"; }
-    else { s.removeAttribute("aria-disabled"); s.href = WHATSAPP ? "https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(m) : "https://ig.me/m/"+IG_USER; }
-  }
-  var toastT;
-  function toast(msg){ $("toastMsg").textContent=msg; $("toast").hidden=false; clearTimeout(toastT); toastT=setTimeout(function(){ $("toast").hidden=true; },2600); }
-  function add(id, btn){
-    if(!BY[id]) return; var key=id;
-    var g = btn && btn.closest(".prod") && btn.closest(".prod").querySelector(".sizes");
-    if (g){
-      var on=g.querySelector('[aria-checked="true"]');
-      if(!on){ g.classList.remove("need"); void g.offsetWidth; g.classList.add("need"); toast("Escolha o tamanho primeiro"); return; }
-      key = id+"|"+on.getAttribute("data-size");
-    }
-    cart[key]=Math.min(99,(cart[key]||0)+1); save(); render(); toast(label(key)+" adicionado");
-  }
-  document.addEventListener("click", function(e){
-    var z=e.target.closest(".sizes [data-size]");
-    if (z){ z.parentNode.classList.remove("need"); z.parentNode.querySelectorAll("[data-size]").forEach(function(o){ o.setAttribute("aria-checked", o===z?"true":"false"); }); return; }
-  });
-  document.addEventListener("click", function(e){
-    var t=e.target.closest("[data-add],[data-pick],[data-inc],[data-dec],[data-rm]"); if(!t) return;
-    if (t.hasAttribute("data-add")) add(t.getAttribute("data-add"), t);
-    else if (t.hasAttribute("data-pick")){ var id=t.getAttribute("data-pick"); cart[id]=Math.min(99,(cart[id]||0)+1); save(); render(); }
-    else if (t.hasAttribute("data-inc")){ var i=t.getAttribute("data-inc"); cart[i]=Math.min(99,(cart[i]||0)+1); save(); render(); }
-    else if (t.hasAttribute("data-dec")){ var d=t.getAttribute("data-dec"); cart[d]=(cart[d]||0)-1; if(cart[d]<=0) delete cart[d]; save(); render(); }
-    else if (t.hasAttribute("data-rm")){ delete cart[t.getAttribute("data-rm")]; save(); render(); }
-  });
-  $("f").addEventListener("input", render);
-  $("f").addEventListener("change", render);
-  $("f").addEventListener("submit", function(e){ e.preventDefault(); });
-  $("clear").addEventListener("click", function(){ cart={}; save(); render(); });
-  $("copy").addEventListener("click", function(){
-    var b = this, t = $("msg");
-    function ok(){ b.textContent = "Copiado!"; setTimeout(function(){ b.textContent = "Copiar mensagem"; }, 1800); }
-    function fallback(){ var d = t.closest("details"); if (d) d.open = true; t.focus(); t.select(); try{ document.execCommand("copy"); ok(); }catch(_){} }
-    if (navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(t.value).then(ok, fallback); } else fallback();
-  });
-  $("send").addEventListener("click", function(e){ if (this.getAttribute("aria-disabled")==="true"){ e.preventDefault(); return; } if (!WHATSAPP){ try{ navigator.clipboard.writeText($("msg").value); }catch(_){} } });
-  // menu
-  var burger=$("burger"), menu=$("menu");
-  function setMenu(o){ menu.hidden=!o; burger.setAttribute("aria-expanded", o?"true":"false"); burger.setAttribute("aria-label", o?"Fechar menu":"Abrir menu"); }
-  burger.addEventListener("click", function(){ setMenu(menu.hidden); });
-  menu.addEventListener("click", function(e){ if (e.target.closest("a")) setMenu(false); });
-  document.addEventListener("keydown", function(e){ if(e.key==="Escape") setMenu(false); });
-  // Uchiha gallery
-  document.querySelectorAll(".th").forEach(function(b){ b.addEventListener("click", function(){
-    var m=$("uMain"); m.src=b.getAttribute("data-src"); m.alt=b.getAttribute("data-alt");
-    document.querySelectorAll(".th").forEach(function(o){ o.classList.toggle("on", o===b); });
-  }); });
-  // size chart modal
-  var modal=$("modal");
-  $("sizeBtn").addEventListener("click", function(){ modal.hidden=false; $("mclose").focus(); });
-  function closeM(){ modal.hidden=true; }
-  $("mclose").addEventListener("click", closeM);
-  modal.addEventListener("click", function(e){ if(e.target===modal) closeM(); });
-  document.addEventListener("keydown", function(e){ if(e.key==="Escape") closeM(); });
-  render();
-})();
+</div>
+</x-dc>
+<script src="./cart.js" charset="utf-8"></script>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":3500}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
 </script>
+</body>
+</html>
