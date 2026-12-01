@@ -220,6 +220,54 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .tico{display:inline-grid;place-items:center;width:40px;height:40px;color:#fff;border-radius:50%}
 .tico svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .tico.wa{background:#25d366}.tico.ig{background:linear-gradient(135deg,#7a3cff,#d62976 55%,#fa7e1e)}
+/* faixa de confiança */
+.trust{margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px));background:#02030a;border-block:1px solid var(--line)}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.tr{display:flex;align-items:center;gap:.8rem;padding:1.1rem 0}
+.tr svg{width:30px;height:30px;flex:none;stroke:var(--sky);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tr span{display:flex;flex-direction:column;font-size:.88rem;color:var(--mut);line-height:1.2}
+.tr b{font-family:var(--display);font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);font-size:1.05rem}
+/* prévia */
+.pv{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:2.4rem;align-items:start;margin-top:2.4rem}
+.pv-stage{container-type:inline-size;width:100%;position:relative;border:1px solid var(--line);background:#050914;overflow:hidden}
+.pv-stage>img{display:block;width:100%;height:auto}
+.pv-t{position:absolute;left:51.5%;transform:translate(-50%,-50%);text-align:center;font-family:var(--display);font-weight:900;font-style:italic;text-transform:uppercase;color:var(--pc,#0b0b0b);mix-blend-mode:multiply;line-height:.95;pointer-events:none;letter-spacing:.01em}
+.pv-n{top:16.6%;font-size:11cqw;white-space:nowrap}
+.pv-a{top:32.5%;width:50%;height:15%;display:flex;align-items:center;justify-content:center;font-size:13cqw}
+.pv-a span{display:block;max-width:100%;text-wrap:balance}
+.pv-a img{max-width:100%;max-height:100%;object-fit:contain;mix-blend-mode:multiply}
+.pv-i{top:78.9%;font-size:6.2cqw;white-space:nowrap}
+.pv-f{display:grid;gap:1.1rem}
+.pv-f label{display:grid;gap:.4rem;font-family:var(--display);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.95rem;color:var(--sky)}
+.pv-f input[type=text],.pv-f input:not([type]){font-size:1.1rem}
+.pv-up{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap}
+.pv-up label.btn{cursor:pointer;color:var(--fg);letter-spacing:.08em;font-size:.95rem}
+.pv-c{display:grid;gap:.5rem;font-family:var(--display);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.95rem;color:var(--sky)}
+.pv-c>div{display:flex;gap:.6rem}
+.sw{width:38px;height:38px;border-radius:50%;background:var(--c);border:2px solid var(--line);cursor:pointer;box-shadow:inset 0 0 0 3px #fff2}
+.sw[aria-checked="true"]{border-color:#fff;box-shadow:0 0 0 3px var(--blue)}
+.pv-note{color:var(--mut);font-size:.88rem;max-width:56ch}
+/* equipes */
+.eqw{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:1.6rem;align-items:start;margin-top:2.4rem}
+.eqf{display:grid;gap:1.1rem;background:var(--panel);border:1px solid var(--line);padding:1.6rem}
+.eqf label,.eqf legend{display:grid;gap:.4rem;font-family:var(--display);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.95rem;color:var(--sky)}
+.eqf legend{display:block;float:none;margin-bottom:.5rem;padding:0}
+.eqf small{text-transform:none;letter-spacing:.02em;color:var(--mut);font-family:var(--body);font-weight:500}
+.eqf fieldset{border:0;padding:0;margin:0}
+.eqf select{background:#060a14;color:var(--fg);border:1px solid var(--line);padding:.8rem 1rem;font:inherit;font-size:1rem;text-transform:none;letter-spacing:normal;min-width:0;width:100%}
+.eqf .stepper{width:fit-content}
+.eqs{position:sticky;top:90px}
+.eqs .btn[aria-disabled="true"]{opacity:.45;pointer-events:none;filter:grayscale(.4)}
+.fabbtn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;height:48px;min-width:48px;padding:0;border-radius:24px;background:var(--grad);color:#fff;box-shadow:0 10px 28px -8px rgba(44,116,255,.75);font-family:var(--display);font-weight:800;letter-spacing:.06em;font-size:1rem;transition:transform .2s}
+.fabbtn:hover{transform:translateY(-2px)}
+.fabbtn svg{width:24px;height:24px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fabbtn .cnt{position:absolute;top:-5px;right:-5px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:#fff;color:#0a1a4a;font-size:.8rem;display:grid;place-items:center}
+.fabbtn .ftot{padding:0 .3rem 0 .9rem}
+.fabbtn .ftot:not([hidden])+.cnt{right:-5px}
+.fabbtn:has(.ftot:not([hidden])) svg{margin-right:.2rem}
+.fabbtn:has(.ftot:not([hidden])){padding-right:.9rem}
+.fabbtn:has(.ftot:not([hidden])) .ftot{padding:0 0 0 .1rem}
+@media (max-width:980px){.pv,.eqw{grid-template-columns:1fr}.pv-stage{max-width:440px;margin-inline:auto}.eqs{position:static}.trust .wrap{grid-template-columns:1fr 1fr;gap:0 1rem}}
 @media (max-width:980px){.prods,#produtos .prods{grid-template-columns:1fr}.prod .stage{aspect-ratio:1/1}}
 /* kits */
 .kits{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
@@ -506,6 +554,10 @@ footer h4{font-size:1.05rem;letter-spacing:.24em;color:var(--mut);margin-bottom:
   .reel{width:min(100%,175px)}.reel .tag{font-size:.7rem;padding:.35rem .7rem}
   .hero::after{width:100%;opacity:.09;-webkit-mask-image:linear-gradient(180deg,transparent,#000 40%);mask-image:linear-gradient(180deg,transparent,#000 40%)}
   .hcontact{justify-content:center;width:100%}
+  .tr{padding:.7rem 0;gap:.6rem}.tr svg{width:24px;height:24px}.tr b{font-size:.9rem}.tr span{font-size:.78rem}
+  .eqf{padding:1rem}
+  .fabbtn .ftot{display:none!important}.fabbtn:has(.ftot:not([hidden])){padding-right:0}
+  header .btn.cartlink{padding:.5rem 1rem;font-size:.85rem;letter-spacing:.08em}
 }
 </style>
 </head>
@@ -529,7 +581,7 @@ footer h4{font-size:1.05rem;letter-spacing:.24em;color:var(--mut);margin-bottom:
     </nav>
   </div>
 <div class="menu" id="menu" hidden>
-    <a href="#servicos">Serviços</a><a href="#precos">Personalização</a><a href="#produtos">Produtos</a><a href="#treino">Roupas para treino</a><a href="#camisas">Camisas</a><a href="#como">Como funciona</a><a href="#info">Informações</a><a href="#pedido">Carrinho</a>
+    <a href="#servicos">Serviços</a><a href="#precos">Personalização</a><a href="#produtos">Produtos</a><a href="#treino">Roupas para treino</a><a href="#camisas">Camisas</a><a href="#equipes">Equipes</a><a href="#como">Como funciona</a><a href="#info">Informações</a><a href="#pedido">Carrinho</a>
   </div>
 </header>
 
@@ -564,6 +616,13 @@ footer h4{font-size:1.05rem;letter-spacing:.24em;color:var(--mut);margin-bottom:
 <div class="ticker" aria-hidden="true"><div>
   <span>Sua marca</span><span>Sua história</span><span>Seu legado</span><span>Sua marca</span><span>Sua história</span><span>Seu legado</span>
   <span>Sua marca</span><span>Sua história</span><span>Seu legado</span><span>Sua marca</span><span>Sua história</span><span>Seu legado</span>
+</div></div>
+
+<div class="trust" aria-label="Vantagens"><div class="wrap">
+  <div class="tr"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span><b>15 dias</b>produção e entrega</span></div>
+  <div class="tr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 4v5c0 4.2-2.8 7.2-7 9-4.2-1.8-7-4.8-7-9V7z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg><span><b>Garantia</b>de 3 meses</span></div>
+  <div class="tr"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg><span><b>Pix, cartão</b>ou dinheiro</span></div>
+  <div class="tr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span><b>Rio de Janeiro</b>atendemos toda a cidade</span></div>
 </div></div>
 
 <section id="servicos"><div class="wrap">
@@ -626,6 +685,35 @@ footer h4{font-size:1.05rem;letter-spacing:.24em;color:var(--mut);margin-bottom:
   </div>
 </div></section></div>
 
+<section id="previa"><div class="wrap">
+  <div class="sec-head">
+    <div class="eyebrow">Veja como fica</div>
+    <h2>Seu nome <span class="grad">no kimono</span></h2>
+    <p>Digite e veja a prévia na hora. É uma simulação para você se imaginar com o kimono; o acabamento final é ajustado pela nossa equipe.</p>
+  </div>
+  <div class="pv">
+    <div class="pv-stage" id="pvStage">
+      <img src="img/kimono-limpo.jpg" alt="Prévia do kimono branco, vista das costas" width="900" height="1194">
+      <div class="pv-t pv-n" id="pvN">NOME</div>
+      <div class="pv-t pv-a" id="pvA"><span id="pvAt">SUA ARTE AQUI</span><img id="pvAi" alt="" hidden></div>
+      <div class="pv-t pv-i" id="pvI">@SEUINSTAGRAM</div>
+    </div>
+    <form class="pv-f" id="pvF" novalidate>
+      <label for="pvNome">Nome nas costas<input id="pvNome" maxlength="18" placeholder="Ex.: JOÃO VICTOR" autocomplete="off"></label>
+      <label for="pvArte">Equipe ou frase da arte<input id="pvArte" maxlength="30" placeholder="Ex.: NORTE FLOW" autocomplete="off"></label>
+      <div class="pv-up">
+        <label class="btn ghost sm" for="pvFile">Usar a minha logo (imagem)</label>
+        <input type="file" id="pvFile" accept="image/*" hidden>
+        <button type="button" class="clear" id="pvRm" hidden>Remover logo</button>
+      </div>
+      <label for="pvIg">Seu Instagram na barra<input id="pvIg" maxlength="24" placeholder="Ex.: @seuinstagram" autocomplete="off"></label>
+      <div class="pv-c"><span>Cor da estampa</span><div role="radiogroup" aria-label="Cor da estampa"><button type="button" class="sw on" role="radio" aria-checked="true" data-c="#0b0b0b" data-n="Preto" style="--c:#0b0b0b" aria-label="Preto"></button><button type="button" class="sw" role="radio" aria-checked="false" data-c="#1f4fd8" data-n="Azul" style="--c:#1f4fd8" aria-label="Azul"></button><button type="button" class="sw" role="radio" aria-checked="false" data-c="#c8102e" data-n="Vermelho" style="--c:#c8102e" aria-label="Vermelho"></button><button type="button" class="sw" role="radio" aria-checked="false" data-c="#0f8a43" data-n="Verde" style="--c:#0f8a43" aria-label="Verde"></button><button type="button" class="sw" role="radio" aria-checked="false" data-c="#d99a00" data-n="Dourado" style="--c:#d99a00" aria-label="Dourado"></button></div></div>
+      <button type="button" class="btn big" id="pvAdd">Adicionar ao carrinho com este visual</button>
+      <p class="pv-note">Sua logo só aparece aqui na prévia, nada é enviado pelo site. Depois do pedido você manda o arquivo (PNG vetorizado) pelo WhatsApp. Personalização completa: R$ 180,00 + frete.</p>
+    </form>
+  </div>
+</div></section>
+
 <div class="band" id="camisas"><section><div class="wrap shirts">
   <div>
     <div class="eyebrow">Camisas personalizadas</div>
@@ -636,7 +724,7 @@ footer h4{font-size:1.05rem;letter-spacing:.24em;color:var(--mut);margin-bottom:
       <div class="use"><i></i><div><b>Equipes</b><span>Esportivas, empresariais, escolares e amadoras</span></div></div>
       <div class="use"><i></i><div><b>Grupos de corrida</b><span>Treinos, desafios, provas e assessorias</span></div></div>
     </div>
-    <div style="margin-top:2rem"><a class="btn" data-contact data-produto="Camisas personalizadas" href="#pedido">Fazer meu orçamento</a></div>
+    <div style="margin-top:2rem"><a class="btn" data-contact data-produto="Camisas personalizadas" href="#pedido">Fazer meu orçamento</a> <a class="btn ghost" href="#equipes">Pedido para equipes</a></div>
   </div>
   <img class="poster" src="img/camisas.jpg" alt="Camisas personalizadas para eventos, equipes e grupos de corrida" loading="lazy">
 </div></section></div>
@@ -719,6 +807,58 @@ footer h4{font-size:1.05rem;letter-spacing:.24em;color:var(--mut);margin-bottom:
     <figure><img src="img/g4.jpg" alt="Logo da equipe estampado no kimono, acabamento final" loading="lazy"><figcaption>Acabamento final</figcaption></figure>
   </div>
 </div></section>
+
+<div class="band" id="equipes"><section><div class="wrap">
+  <div class="sec-head">
+    <div class="eyebrow">Equipes e academias</div>
+    <h2>Pedido para <span class="grad">equipes</span></h2>
+    <p>Vários kimonos ou camisas de uma vez? Preencha e mande o orçamento direto no WhatsApp.</p>
+  </div>
+  <div class="eqw">
+    <form id="ef" class="eqf" novalidate>
+      <div class="two">
+        <label for="eEq">Equipe ou academia *<input id="eEq" autocomplete="organization" placeholder="Nome da equipe"></label>
+        <label for="eRe">Responsável *<input id="eRe" autocomplete="name" placeholder="Seu nome"></label>
+      </div>
+      <div class="two">
+        <label for="eProd">Produto<select id="eProd">
+          <option value="completa" data-p="180">Kimono – Personalização completa (R$ 180)</option>
+          <option value="bra" data-p="180">Kimono – Padronização BRA (R$ 180)</option>
+          <option value="anime" data-p="200">Kimono – Arte anime (R$ 200)</option>
+          <option value="camisa" data-p="100">Camisa oversized de treino (R$ 100)</option>
+          <option value="evento" data-p="">Camisas para evento ou equipe (sob consulta)</option>
+          <option value="misto" data-p="">Pedido misto ou outro (sob consulta)</option>
+        </select></label>
+        <label for="eQtd">Quantidade
+          <span class="stepper"><button type="button" id="eMenos" aria-label="Diminuir">−</button><input id="eQtd" type="number" min="1" max="999" value="5" inputmode="numeric"><button type="button" id="eMais" aria-label="Aumentar">+</button></span>
+        </label>
+      </div>
+      <fieldset class="eqa"><legend>Como está a arte?</legend>
+        <div class="seg">
+          <label><input type="radio" name="eArte" value="Já tenho a arte em PNG vetorizado" checked><span>Tenho PNG vetorizado</span></label>
+          <label><input type="radio" name="eArte" value="Preciso vetorizar a arte (+ R$ 40)" data-x="40"><span>Preciso vetorizar <small>+ R$ 40</small></span></label>
+          <label><input type="radio" name="eArte" value="Ainda não tenho a arte"><span>Ainda não tenho</span></label>
+        </div>
+      </fieldset>
+      <label for="eData">Data desejada <small>(opcional, produção em até 15 dias)</small><input id="eData" type="date"></label>
+      <label for="eLista">Nomes e tamanhos <small>(opcional, pode mandar depois)</small><textarea id="eLista" placeholder="Ex.:&#10;João – A2&#10;Maria – A1"></textarea></label>
+      <label for="eObs">Observações<textarea id="eObs" placeholder="Cores, logo, posições da estampa..."></textarea></label>
+    </form>
+    <aside class="sum eqs" aria-live="polite">
+      <h3>Seu orçamento</h3>
+      <dl>
+        <div><dt>Produto</dt><dd id="eSProd">—</dd></div>
+        <div><dt>Quantidade</dt><dd id="eSQtd">5</dd></div>
+        <div id="eSVet" hidden><dt>Vetorização</dt><dd>R$ 40,00</dd></div>
+        <div><dt>Prazo</dt><dd>Até 15 dias</dd></div>
+      </dl>
+      <div class="total"><span>Estimativa</span><strong id="eTot" class="grad">R$ 0,00</strong><small id="eNote">+ frete. Valor final para equipes combinado no WhatsApp.</small></div>
+      <a class="btn" id="eSend" href="#" target="_blank" rel="noopener" aria-disabled="true">Pedir orçamento no WhatsApp</a>
+      <p class="note" id="eHint">Preencha equipe e responsável para enviar.</p>
+      <p class="note">Pagamento em dinheiro, cartão ou Pix. Garantia de 3 meses.</p>
+    </aside>
+  </div>
+</div></section></div>
 
 <div class="band" id="como"><section><div class="wrap">
   <div class="sec-head">
@@ -827,7 +967,7 @@ footer h4{font-size:1.05rem;letter-spacing:.24em;color:var(--mut);margin-bottom:
     </div>
     <nav class="fnav" aria-label="Rodapé">
       <h4>Navegue</h4>
-      <a href="#servicos">Serviços</a><a href="#precos">Personalização completa</a><a href="#produtos">Produtos</a><a href="#treino">Roupas para treino</a><a href="#info">Informações do pedido</a><a href="#faq">Dúvidas</a>
+      <a href="#servicos">Serviços</a><a href="#precos">Personalização completa</a><a href="#produtos">Produtos</a><a href="#treino">Roupas para treino</a><a href="#equipes">Pedido para equipes</a><a href="#info">Informações do pedido</a><a href="#faq">Dúvidas</a>
     </nav>
     <div class="fcontact">
       <h4>Fale com a gente</h4>
@@ -841,7 +981,7 @@ footer h4{font-size:1.05rem;letter-spacing:.24em;color:var(--mut);margin-bottom:
   </div>
 </footer>
 
-<div class="fab"><a class="btn sm cartlink" href="#pedido">Carrinho<span class="cnt" hidden>0</span><span class="ftot" hidden></span></a></div>
+<div class="fab"><a class="fabbtn cartlink" href="#pedido" aria-label="Abrir carrinho" title="Carrinho"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.2l2.1 10.2a1.5 1.5 0 001.5 1.2h8.2a1.5 1.5 0 001.5-1.1L20 8H6.2"/><circle cx="9.5" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></svg><span class="ftot" hidden></span><span class="cnt" hidden>0</span></a></div>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden><span id="toastMsg"></span> <a href="#pedido" id="toastLink">Ver carrinho</a></div>
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Tabela de medidas" hidden><div class="mbox"><button type="button" class="mclose" id="mclose" aria-label="Fechar">×</button><img src="img/tabela-medidas.jpg" alt="Tabela de medidas da camiseta oversized: P, M, G e GG" width="447" height="447"></div></div>
 
@@ -992,9 +1132,74 @@ var IG_USER = "sublimission_";
   $("mclose").addEventListener("click", closeM);
   modal.addEventListener("click", function(e){ if(e.target===modal) closeM(); });
   document.addEventListener("keydown", function(e){ if(e.key==="Escape") closeM(); });
+  // prévia do nome no kimono
+  (function(){
+    var st=$("pvStage"); if(!st) return;
+    var N=$("pvN"),A=$("pvA"),At=$("pvAt"),Ai=$("pvAi"),I=$("pvI"),cor="#0b0b0b",corNome="Preto";
+    function fit(el,mw,mh,base){ var w=st.clientWidth; if(!w) return; var f=w*base/100; el.style.fontSize=f+"px";
+      var n=0; while(n++<40 && f>6 && (el.scrollWidth>w*mw/100+1 || (mh && el.scrollHeight>w*mh/100*1.19+1))){ f*=.94; el.style.fontSize=f+"px"; } }
+    function up(){
+      N.textContent=($("pvNome").value.trim()||"NOME").toUpperCase();
+      At.textContent=($("pvArte").value.trim()||"SUA ARTE AQUI").toUpperCase();
+      var ig=$("pvIg").value.trim()||"@seuinstagram"; if(ig.charAt(0)!=="@") ig="@"+ig; I.textContent=ig.toUpperCase();
+      st.style.setProperty("--pc",cor);
+      N.style.fontSize=""; I.style.fontSize=""; A.style.fontSize="";
+      var w=st.clientWidth; if(!w) return;
+      N.style.fontSize=(w*.11)+"px"; I.style.fontSize=(w*.062)+"px";
+      fit(N,52,0,11); fit(I,62,0,6.2);
+      if(Ai.hidden){ A.style.fontSize=(w*.13)+"px"; var f=w*.13,n=0; while(n++<40&&f>6&&(At.scrollWidth>w*.5+1||At.offsetHeight>w*.15*1.19)){ f*=.94; A.style.fontSize=f+"px"; } }
+    }
+    ["pvNome","pvArte","pvIg"].forEach(function(id){ $(id).addEventListener("input",up); });
+    document.querySelectorAll(".sw").forEach(function(b){ b.addEventListener("click",function(){
+      cor=b.getAttribute("data-c"); corNome=b.getAttribute("data-n");
+      document.querySelectorAll(".sw").forEach(function(o){ o.setAttribute("aria-checked", String(o===b)); }); up(); }); });
+    $("pvFile").addEventListener("change",function(){ var f=this.files&&this.files[0]; if(!f||!/^image\//.test(f.type)) return;
+      var r=new FileReader(); r.onload=function(){ Ai.src=r.result; Ai.hidden=false; At.hidden=true; $("pvRm").hidden=false; up(); }; r.readAsDataURL(f); });
+    $("pvRm").addEventListener("click",function(){ Ai.hidden=true; Ai.removeAttribute("src"); At.hidden=false; $("pvRm").hidden=true; $("pvFile").value=""; up(); });
+    $("pvAdd").addEventListener("click",function(){
+      var n=$("pvNome").value.trim(), a=$("pvArte").value.trim(), ig=$("pvIg").value.trim();
+      var l="Prévia do site: nome \""+(n||"—")+"\", arte "+(Ai.hidden?"\""+(a||"—")+"\"":"com a minha logo (envio pelo WhatsApp)")+", Instagram \""+(ig||"—")+"\", cor "+corNome+".";
+      var o=$("obs"), rest=o.value.split("\n").filter(function(x){ return x.indexOf("Prévia do site:")!==0; }).join("\n").trim();
+      o.value=(rest?rest+"\n":"")+l; add("completa");
+    });
+    window.addEventListener("resize",up);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(up);
+    up();
+  })();
+  // pedido para equipes
+  (function(){
+    var f=$("ef"); if(!f) return;
+    function money2(n){ return "R$ "+n.toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2}); }
+    function q(){ var v=parseInt($("eQtd").value,10); return isNaN(v)||v<1?1:Math.min(999,v); }
+    function msg(){
+      var o=$("eProd").options[$("eProd").selectedIndex], p=parseFloat(o.getAttribute("data-p")), arte=f.querySelector('input[name="eArte"]:checked'), x=+(arte.getAttribute("data-x")||0);
+      var tot=isNaN(p)?null:p*q()+x;
+      var l=["Olá, Sublimission! Quero um orçamento para equipe/academia:","","Equipe: "+$("eEq").value.trim(),"Responsável: "+$("eRe").value.trim(),"Produto: "+o.textContent.replace(/ \(.*\)$/,""),"Quantidade: "+q(),"Arte: "+arte.value];
+      if($("eData").value){ var d=$("eData").value.split("-"); l.push("Data desejada: "+d[2]+"/"+d[1]+"/"+d[0]); }
+      if(tot!==null) l.push("Estimativa: "+money2(tot)+" + frete");
+      if($("eLista").value.trim()) l.push("","Nomes e tamanhos:",$("eLista").value.trim());
+      if($("eObs").value.trim()) l.push("","Observações: "+$("eObs").value.trim());
+      return {t:l.join("\n"),tot:tot,opt:o,x:x};
+    }
+    function r(){
+      var m=msg(); $("eQtd").value=q();
+      $("eSProd").textContent=m.opt.textContent.replace(/ \(.*\)$/,""); $("eSQtd").textContent=q(); $("eSVet").hidden=!m.x;
+      $("eTot").textContent=m.tot===null?"Sob consulta":money2(m.tot);
+      $("eNote").textContent=m.tot===null?"Valor combinado no WhatsApp.":"+ frete. Valor final para equipes combinado no WhatsApp.";
+      var ok=$("eEq").value.trim()&&$("eRe").value.trim(), s=$("eSend");
+      $("eHint").hidden=!!ok;
+      if(ok){ s.removeAttribute("aria-disabled"); s.href="https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(m.t); } else { s.setAttribute("aria-disabled","true"); s.href="#equipes"; }
+    }
+    f.addEventListener("input",r); f.addEventListener("change",r);
+    $("eMenos").addEventListener("click",function(){ $("eQtd").value=Math.max(1,q()-1); r(); });
+    $("eMais").addEventListener("click",function(){ $("eQtd").value=Math.min(999,q()+1); r(); });
+    $("eSend").addEventListener("click",function(e){ if(this.getAttribute("aria-disabled")==="true") e.preventDefault(); });
+    f.addEventListener("submit",function(e){ e.preventDefault(); });
+    r();
+  })();
   // revelar ao rolar
   (function(){
-    var sel=".sec-head,.prod,.combo,.svc>a,.step,.inf,.diff,.gal>figure,.qa,.care,.sum,.fgrid>div";
+    var sel=".sec-head,.pv-stage,.eqf,.eqs,.prod,.combo,.svc>a,.step,.inf,.diff,.gal>figure,.qa,.care,.sum,.fgrid>div";
     var els=[].slice.call(document.querySelectorAll(sel));
     if(!("IntersectionObserver" in window) || (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)) return;
     var io=new IntersectionObserver(function(en){ en.forEach(function(x){ if(x.isIntersecting){ x.target.classList.add("in"); io.unobserve(x.target); } }); },{threshold:.08});
