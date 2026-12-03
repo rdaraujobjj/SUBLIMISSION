@@ -1,0 +1,62 @@
+/* ============================================================
+   Sublimission - dados da loja (edite aqui para manter a loja)
+   Para adicionar um produto, copie um bloco de PRODUTOS e ajuste.
+   categoria: "kimonos" | "camisas"
+   preco: número em reais (null = sob consulta)
+   opcoes: kimono (cor + tamanho de kimono), tamanhos (lista),
+           nome (campo de nome), arte (escolha de arte), obs (observações)
+   ============================================================ */
+window.SM = {
+  whatsapp: "5521995851494",
+  instagram: "sublimission_",
+  sheetUrl: "",            /* link do Apps Script (opcional) */
+  vetorizacao: 40,         /* valor da vetorização da arte */
+  categorias: [
+    { id: "kimonos", nome: "Kimonos personalizados" },
+    { id: "camisas", nome: "Camisas personalizadas" }
+  ],
+  cores: [["Branco","#f4f4f4"],["Azul","#1f4fd8"],["Preto","#111"],["Cinza","#8b8f98"]],
+  tamanhosKimono: [
+    ["Adulto", ["A0","A1","A2","A3","A4","A5"]],
+    ["Feminino", ["F1","F2","F3","F4","F5"]],
+    ["Infantil", ["M0","M1","M2","M3","M4"]]
+  ],
+  tamanhosCamisa: ["P","M","G","GG","XG"],
+  produtos: [
+    { id:"completa", categoria:"kimonos", nome:"Personalização completa", preco:170, destaque:"Mais pedido",
+      resumo:"Nome, logo e arte da sua equipe no kimono.",
+      descricao:"Peito, costas e calça, mais nome e barra personalizados, com a sua arte em alta definição. O kimono é o seu; a gente estampa.",
+      imagens:["img/kimono-completo.jpg","img/kimono-modelo.jpg"],
+      opcoes:{ kimono:true, nome:true, arte:true, obs:true } },
+    { id:"kit", categoria:"kimonos", nome:"Kit Padrão", preco:130,
+      resumo:"Logo no peito, nas costas e na calça.",
+      descricao:"Padronização para equipes: logo no peito, nas costas e na calça (coxa).",
+      imagens:["img/kit-padrao.jpg"],
+      opcoes:{ kimono:true, arte:true, obs:true } },
+    { id:"bra", categoria:"kimonos", nome:"Padronização BRA", preco:150,
+      resumo:"Seu nome e a sigla BRA nas costas.",
+      descricao:"Nome e a sigla BRA nas costas do kimono, ideal para equipes e academias.",
+      imagens:["img/kimono-bra.jpg"],
+      opcoes:{ kimono:true, nome:true, obs:true } },
+    { id:"kimono-anime", categoria:"kimonos", nome:"Kimono personalizado anime", preco:200,
+      resumo:"Desenho anime em alta definição nas costas.",
+      descricao:"Arte anime nas costas do kimono, com impressão em alta definição.",
+      imagens:["img/kimono-dontgiveup.webp"],
+      opcoes:{ kimono:true, obs:true } },
+    { id:"camisa-triangulo", categoria:"camisas", nome:"Camisa oversized Triângulo", preco:100,
+      resumo:"Arte do Triângulo nas costas.",
+      descricao:"Camisa oversized de treino com arte nas costas. Confira a tabela de medidas antes de escolher o tamanho.",
+      imagens:["img/camisa-triangulo.webp"],
+      opcoes:{ tamanhos:true, obs:true } },
+    { id:"camisa-anime", categoria:"camisas", nome:"Camisa oversized anime", preco:100,
+      resumo:"Símbolo no peito e arte nas costas.",
+      descricao:"Camisa oversized preta com símbolo no peito e arte anime nas costas.",
+      imagens:["img/camisa-anime-mockup.webp"],
+      opcoes:{ tamanhos:true, obs:true } },
+    { id:"camisa-uchiha", categoria:"camisas", nome:"Camisa anime Uchiha", preco:100,
+      resumo:"Símbolo no peito e arte nas costas.",
+      descricao:"Camisa anime Uchiha com símbolo no peito e arte nas costas.",
+      imagens:["img/uchiha-modelo.jpg","img/uchiha-frente.jpg","img/uchiha-costas.jpg","img/uchiha-torii.jpg"],
+      opcoes:{ tamanhos:true, obs:true } }
+  ]
+};

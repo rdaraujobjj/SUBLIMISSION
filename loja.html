@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Loja Sublimission | Kimonos e camisas personalizados</title>
+<meta name="description" content="Loja online da Sublimission: kimonos de jiu-jitsu e camisas personalizados no Rio de Janeiro. Escolha o produto, monte o carrinho e finalize pelo WhatsApp.">
+<meta name="theme-color" content="#03050a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800;900&family=Saira:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/loja.css">
+</head>
+<body>
+<div class="qbar"><p>Pix, cartão ou dinheiro <span>Garantia de 3 meses</span> <span>Produção em até 15 dias</span></p></div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Sublimission, página inicial"><img src="img/logo-h.jpg" alt="Sublimission" width="150" height="38"></a>
+    <nav aria-label="Principal">
+      <a class="l" href="index.html">Início</a>
+      <a class="l" href="#/" data-cat="kimonos">Kimonos</a>
+      <a class="l" href="#/" data-cat="camisas">Camisas</a>
+      <a class="l" href="index.html#equipes">Equipes</a>
+      <a class="l" href="index.html#faq">Dúvidas</a>
+      <a class="tico wa" id="hWa" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 00-7.8 13.5L3 21l4.7-1.2A9 9 0 1012 3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .7a4 4 0 01-2-2l.7-1-1-2z"/></svg></a>
+      <a class="tico cart" href="#/carrinho" aria-label="Abrir carrinho" title="Carrinho"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.2l2.1 10.2a1.5 1.5 0 001.5 1.2h8.2a1.5 1.5 0 001.5-1.1L20 8H6.2"/><circle cx="9.5" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></svg><span class="cnt" id="hCnt" hidden>0</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="app">
+  <!-- Catálogo -->
+  <section id="v-cat" class="view"><div class="wrap">
+    <nav class="crumbs" aria-label="Navegação"><a href="index.html">Início</a> <span>/</span> <b>Loja</b></nav>
+    <div class="sec-head">
+      <div class="eyebrow">Loja online</div>
+      <h1 class="h1">Escolha, personalize e <span class="grad">peça pelo WhatsApp</span></h1>
+      <p>Valores já com a estampa. O frete é calculado pelo seu endereço e confirmado na conversa.</p>
+    </div>
+    <div class="tabs" id="tabs" role="tablist" aria-label="Categorias"></div>
+    <div class="lgrid" id="grid"></div>
+    <div class="ctas"><a class="btn ghost" href="index.html#equipes">Pedido para equipes e academias</a><a class="btn ghost" data-wa="Olá, Sublimission! Vim pela loja e gostaria de mais informações.">Tirar dúvidas no WhatsApp</a></div>
+  </div></section>
+
+  <!-- Produto -->
+  <section id="v-prod" class="view" hidden><div class="wrap" id="prod"></div></section>
+
+  <!-- Carrinho -->
+  <section id="v-cart" class="view" hidden><div class="wrap">
+    <nav class="crumbs" aria-label="Navegação"><a href="index.html">Início</a> <span>/</span> <a href="#/">Loja</a> <span>/</span> <b>Carrinho</b></nav>
+    <div class="sec-head"><h1 class="h1">Seu <span class="grad">carrinho</span></h1></div>
+    <div class="cartw" id="cart"></div>
+  </div></section>
+</main>
+
+<footer>
+  <div class="wrap fgrid" style="grid-template-columns:1fr auto;align-items:center">
+    <div class="fbrand"><img src="img/logo-h.jpg" alt="Sublimission" width="150" height="38" loading="lazy"><p class="fdesc">Sublimação e personalizados. Atendemos toda a cidade do Rio de Janeiro.</p></div>
+    <nav class="fnav" aria-label="Rodapé"><a href="index.html">Página inicial</a><a href="#/">Loja</a><a href="#/carrinho">Carrinho</a><a href="index.html#faq">Perguntas frequentes</a></nav>
+    <div class="fbottom"><small>© Sublimission. Sublimação e personalizados.</small></div>
+  </div>
+</footer>
+
+<div class="fab" id="fab"><a class="fabbtn" href="#/carrinho" aria-label="Abrir carrinho"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.2l2.1 10.2a1.5 1.5 0 001.5 1.2h8.2a1.5 1.5 0 001.5-1.1L20 8H6.2"/><circle cx="9.5" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></svg><span class="ftot" id="fTot"></span><span class="cnt" id="fCnt">0</span></a></div>
+<div class="toast" id="toast" hidden><span id="toastMsg"></span><a href="#/carrinho">Ver carrinho</a></div>
+
+<script src="data/produtos.js"></script>
+<script src="js/loja.js"></script>
+</body>
+</html>
