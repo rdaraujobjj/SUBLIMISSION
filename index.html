@@ -590,6 +590,20 @@ nav a.l.loja{color:var(--sky)}
 @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(44,116,255,.5)}50%{box-shadow:0 0 0 12px rgba(44,116,255,0)}}
 .hero .btn.big{animation:pulse 2.6s infinite}
 @media (max-width:640px){.ctas .btn,.hero .cta .btn.big{width:100%}.benef li{font-size:.95rem}.hero .cta .btn.ghost{display:none}}
+
+/* portfólio */
+.port{columns:3;column-gap:1rem}
+.pf{margin:0 0 1rem;break-inside:avoid;position:relative;border:1px solid var(--line);overflow:hidden;background:#000}
+.pbtn{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.pf img{width:100%;height:auto;transition:transform .5s}
+.pf:hover img{transform:scale(1.04)}
+.pf figcaption{position:absolute;inset:auto 0 0 0;padding:2.2rem 1rem .8rem;background:linear-gradient(0deg,rgba(3,5,10,.92),transparent);font-family:var(--display);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.9rem;pointer-events:none}
+.lb{position:fixed;inset:0;z-index:70;background:rgba(2,3,10,.94);display:grid;place-items:center;padding:16px}
+.lb[hidden]{display:none}
+.lb img{max-width:100%;max-height:92vh;object-fit:contain}
+.lbx{position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(3,5,10,.85);color:#fff;font-size:1.8rem;line-height:1;cursor:pointer}
+@media (max-width:980px){.port{columns:2}}
+@media (max-width:640px){.port{columns:auto;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:.8rem;margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px));scrollbar-width:none}.port::-webkit-scrollbar{display:none}.pf{flex:0 0 72%;scroll-snap-align:start;margin:0}.pf img{height:380px;object-fit:cover}}
 </style>
 </head>
 <body>
@@ -601,6 +615,7 @@ nav a.l.loja{color:var(--sky)}
     <button type="button" class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
     <nav aria-label="Principal">
       <a class="l loja" href="loja.html">Loja</a>
+      <a class="l" href="#portfolio">Portfólio</a>
       <a class="l" href="#servicos">Serviços</a>
       <a class="l" href="#precos">Personalização</a>
       <a class="l" href="#produtos">Produtos</a>
@@ -614,7 +629,7 @@ nav a.l.loja{color:var(--sky)}
     </nav>
   </div>
 <div class="menu" id="menu" hidden>
-    <a href="loja.html" style="color:var(--sky)">Loja online</a><a href="#servicos">Serviços</a><a href="#precos">Personalização</a><a href="#produtos">Produtos</a><a href="#treino">Roupas para treino</a><a href="#camisas">Camisas</a><a href="#equipes">Equipes</a><a href="#como">Como funciona</a><a href="#info">Informações</a><a href="#pedido">Carrinho</a>
+    <a href="loja.html" style="color:var(--sky)">Loja online</a><a href="#servicos">Serviços</a><a href="#precos">Personalização</a><a href="#produtos">Produtos</a><a href="#treino">Roupas para treino</a><a href="#camisas">Camisas</a><a href="#portfolio">Portfólio</a><a href="#equipes">Equipes</a><a href="#como">Como funciona</a><a href="#info">Informações</a><a href="#pedido">Carrinho</a>
   </div>
 </header>
 
@@ -747,7 +762,7 @@ nav a.l.loja{color:var(--sky)}
     </div>
     <form class="pv-f" id="pvF" novalidate>
       <label for="pvNome">Nome nas costas<input id="pvNome" maxlength="18" placeholder="Ex.: JOÃO VICTOR" autocomplete="off"></label>
-      <label for="pvArte">Equipe ou frase da arte<input id="pvArte" maxlength="30" placeholder="Ex.: NORTE FLOW" autocomplete="off"></label>
+      <label for="pvArte">Equipe ou frase da arte<input id="pvArte" maxlength="30" placeholder="Ex.: SUA EQUIPE" autocomplete="off"></label>
       <div class="pv-up">
         <label class="btn ghost sm" for="pvFile">Usar a minha logo (imagem)</label>
         <input type="file" id="pvFile" accept="image/*" hidden>
@@ -855,6 +870,16 @@ nav a.l.loja{color:var(--sky)}
   </div>
 </div></section>
 
+<section id="portfolio"><div class="wrap">
+  <div class="sec-head">
+    <div class="eyebrow">Portfólio</div>
+    <h2>Quem já veste a <span class="grad">Sublimission</span></h2>
+    <p>A equipe Norte Flow foi um dos nossos primeiros clientes. Fotos reais de treino, com o trabalho aprovado no tatame.</p>
+  </div>
+  <div class="port"><figure class="pf"><button type="button" class="pbtn" data-full="img/port-1.webp" aria-label="Ampliar foto: Jonathan · Norte Flow"><img src="img/port-1.webp" alt="Jonathan · Norte Flow: kimono ou camisa personalizada pela Sublimission" width="459" height="689" loading="lazy" decoding="async"></button><figcaption>Jonathan · Norte Flow</figcaption></figure><figure class="pf"><button type="button" class="pbtn" data-full="img/port-2.webp" aria-label="Ampliar foto: Nayara · Norte Flow"><img src="img/port-2.webp" alt="Nayara · Norte Flow: kimono ou camisa personalizada pela Sublimission" width="459" height="689" loading="lazy" decoding="async"></button><figcaption>Nayara · Norte Flow</figcaption></figure><figure class="pf"><button type="button" class="pbtn" data-full="img/port-3.webp" aria-label="Ampliar foto: João Victor · na aula"><img src="img/port-3.webp" alt="João Victor · na aula: kimono ou camisa personalizada pela Sublimission" width="900" height="600" loading="lazy" decoding="async"></button><figcaption>João Victor · na aula</figcaption></figure><figure class="pf"><button type="button" class="pbtn" data-full="img/port-4.webp" aria-label="Ampliar foto: João Victor · costas completa"><img src="img/port-4.webp" alt="João Victor · costas completa: kimono ou camisa personalizada pela Sublimission" width="459" height="689" loading="lazy" decoding="async"></button><figcaption>João Victor · costas completa</figcaption></figure><figure class="pf"><button type="button" class="pbtn" data-full="img/port-5.webp" aria-label="Ampliar foto: Camisa de treino na luta"><img src="img/port-5.webp" alt="Camisa de treino na luta: kimono ou camisa personalizada pela Sublimission" width="459" height="689" loading="lazy" decoding="async"></button><figcaption>Camisa de treino na luta</figcaption></figure><figure class="pf"><button type="button" class="pbtn" data-full="img/port-6.webp" aria-label="Ampliar foto: Nome, logo e @ no kimono"><img src="img/port-6.webp" alt="Nome, logo e @ no kimono: kimono ou camisa personalizada pela Sublimission" width="900" height="600" loading="lazy" decoding="async"></button><figcaption>Nome, logo e @ no kimono</figcaption></figure><figure class="pf"><button type="button" class="pbtn" data-full="img/port-7.webp" aria-label="Ampliar foto: Camisa preta de treino"><img src="img/port-7.webp" alt="Camisa preta de treino: kimono ou camisa personalizada pela Sublimission" width="459" height="689" loading="lazy" decoding="async"></button><figcaption>Camisa preta de treino</figcaption></figure><figure class="pf"><button type="button" class="pbtn" data-full="img/port-8.webp" aria-label="Ampliar foto: Nayara · nome e @"><img src="img/port-8.webp" alt="Nayara · nome e @: kimono ou camisa personalizada pela Sublimission" width="600" height="900" loading="lazy" decoding="async"></button><figcaption>Nayara · nome e @</figcaption></figure></div>
+  <div class="ctas"><a class="btn big" href="loja.html">Quero o meu também</a><a class="btn ghost" data-wa="Olá, Sublimission! Vi o portfólio no site e quero personalizar o meu." href="#pedido">Falar no WhatsApp</a></div>
+</div></section>
+<div id="lb" class="lb" hidden><button type="button" class="lbx" aria-label="Fechar">×</button><img alt=""></div>
 <div class="band" id="equipes"><section><div class="wrap">
   <div class="sec-head">
     <div class="eyebrow">Equipes e academias</div>
@@ -1346,6 +1371,11 @@ var IG_USER = "sublimission_";
   })();
   render();
 })();
+
+(function(){var lb=document.getElementById("lb");if(!lb)return;var im=lb.querySelector("img");
+document.addEventListener("click",function(e){var b=e.target.closest(".pbtn");if(b){im.src=b.getAttribute("data-full");lb.hidden=false;return;}
+if(e.target.closest(".lbx")||e.target===lb)lb.hidden=true;});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")lb.hidden=true;});})();
 </script>
 
 </body></html>
