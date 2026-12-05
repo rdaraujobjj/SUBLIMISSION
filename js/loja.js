@@ -34,10 +34,10 @@
     var list=P.filter(function(p){ return cat==="todos"||p.categoria===cat; });
     $("grid").innerHTML=list.map(function(p,i){
       return '<article class="prod'+(p.destaque?' best':'')+'" data-go="'+p.id+'">'+
-        (p.destaque?'<span class="ribbon">'+esc(p.destaque)+'</span>':'')+
+        ((p.destaque||p.selo)?'<span class="ribbon">'+esc(p.destaque||p.selo)+'</span>':'')+
         '<a class="stage" href="#/produto/'+p.id+'" aria-label="Ver '+esc(p.nome)+'"><img src="'+p.imagens[0]+'" alt="'+esc(p.nome)+'" width="400" height="500"'+(i>1?' loading="lazy"':'')+' decoding="async"></a>'+
         '<div class="pb"><h3><a href="#/produto/'+p.id+'">'+esc(p.nome)+'</a></h3><p>'+esc(p.resumo)+'</p>'+
-        '<div class="row"><span class="price">'+price(p)+'</span><a class="btn sm" href="#/produto/'+p.id+'">Comprar</a></div></div></article>';
+        '<div class="row"><span class="price"><small>R$</small>'+(p.preco==null?'Consultar':p.preco.toLocaleString('pt-BR',{minimumFractionDigits:2}))+'<em>+ frete</em></span><a class="btn sm" href="#/produto/'+p.id+'">Comprar</a></div></div></article>';
     }).join("");
   }
 
@@ -63,9 +63,14 @@
     if(o.obs) h+='<label class="opt" for="pObs">Observações <span class="hint">opcional</span><textarea id="pObs" maxlength="300" placeholder="Algum detalhe do pedido?"></textarea></label>';
     h+='<div class="buy"><div class="qrow"><div class="stepper"><button type="button" id="qm" aria-label="Diminuir">−</button><input id="qty" value="1" inputmode="numeric" aria-label="Quantidade"><button type="button" id="qp" aria-label="Aumentar">+</button></div><div class="sub" id="psub"></div></div>'+
        '<button type="button" class="btn big" id="addBtn">Adicionar ao carrinho</button><a class="btn ghost" href="#/">Continuar comprando</a></div></div></div>';
-    $("prod").innerHTML=h; sub();
+    h+='<div class="sbar" id="sbar"><div><small>Total</small><b id="psub2"></b></div><button type="button" class="btn" id="addBtn2">Adicionar ao carrinho</button></div>';
+    $("prod").innerHTML=h;
+    try{ var pv=JSON.parse(localStorage.getItem("sm-previa")||"null");
+      if(pv && o.nome && pv.nome && $("pNome")){ $("pNome").value=pv.nome; st.nome=pv.nome; }
+      if(pv && o.obs && $("pObs") && (pv.nome||pv.arte)){ var ob="Visual da prévia: fonte "+pv.fonte+", estilo "+pv.estilo+", cor "+pv.cor+(pv.arte?", arte \""+pv.arte+"\"":"")+(pv.ig?", Instagram "+pv.ig:""); $("pObs").value=ob; st.obs=ob; } }catch(_){}
+    sub();
   }
-  function sub(){ var el=$("psub"); if(!el||!cur) return; var e=(cur.opcoes.arte&&st.arte==="vetorizar")?C.vetorizacao:0; el.textContent=cur.preco==null?"Sob consulta":money(cur.preco*st.qty+e); }
+  function sub(){ var el=$("psub"); if(!el||!cur) return; var e=(cur.opcoes.arte&&st.arte==="vetorizar")?C.vetorizacao:0; var tx=cur.preco==null?"Sob consulta":money(cur.preco*st.qty+e); el.textContent=tx; var e2=$("psub2"); if(e2) e2.textContent=tx; }
   function need(id,msg){ var e=$(id); if(e){ e.classList.remove("need"); void e.offsetWidth; e.classList.add("need"); e.scrollIntoView({block:"center",behavior:"smooth"}); } toast(msg); }
   function addCurrent(){
     var o=cur.opcoes||{};
@@ -75,7 +80,11 @@
     var f=cart.filter(function(x){return sig(x)===sig(l);})[0];
     if(f) f.qty=Math.min(99,f.qty+l.qty); else cart.push(l);
     save(); badge(); toast("Adicionado ao carrinho");
-    var b=$("addBtn"); b.textContent="Adicionado ✓"; b.classList.add("added"); setTimeout(function(){ b.textContent="Adicionar ao carrinho"; b.classList.remove("added"); },1400);
+    document.querySelectorAll(".cartlink").forEach(function(c){ c.classList.remove("bump"); void c.offsetWidth; c.classList.add("bump"); });
+    ["addBtn","addBtn2"].forEach(function(id){ var b=$(id); if(!b) return; var t=b.getAttribute("data-t")||b.textContent;
+      b.setAttribute("data-t",t); b.innerHTML='<span class="spin" aria-hidden="true"></span>Adicionando';
+      setTimeout(function(){ b.textContent="Adicionado ✓"; b.classList.add("added"); },450);
+      setTimeout(function(){ b.textContent=t; b.classList.remove("added"); },1800); });
   }
 
   /* ---------- carrinho ---------- */
@@ -120,15 +129,16 @@
   }
 
   /* ---------- chrome ---------- */
-  function badge(){ var n=count(), t=totals();
-    var h=$("hCnt"); h.hidden=!n; h.textContent=n;
-    $("fCnt").textContent=n; $("fTot").textContent=n?money(t.total):""; $("fab").hidden=!n || /carrinho/.test(location.hash); }
+  function badge(){ var n=count();
+    document.querySelectorAll(".cartlink .cnt").forEach(function(c){ c.hidden=!n; c.textContent=n; });
+    var f=$("fab"); if(f) f.classList.toggle("show", n>0 && !/carrinho/.test(location.hash)); }
   function route(){
     var h=location.hash||"#/", m=h.match(/^#\/produto\/([\w-]+)/);
     ["v-cat","v-prod","v-cart"].forEach(function(v){ $(v).hidden=true; });
     if(m){ $("v-prod").hidden=false; renderProd(m[1]); document.title=(BY[m[1]]?BY[m[1]].nome+" | ":"")+"Loja Sublimission"; }
     else if(/^#\/carrinho/.test(h)){ $("v-cart").hidden=false; renderCart(); document.title="Carrinho | Loja Sublimission"; }
     else { $("v-cat").hidden=false; renderTabs(); renderGrid(); document.title="Loja Sublimission | Kimonos e camisas personalizados"; }
+    document.body.classList.toggle("onprod",!!m);
     badge(); window.scrollTo(0,0);
   }
   document.addEventListener("click",function(e){
@@ -140,7 +150,7 @@
     if((b=t.closest("[data-tam]"))){ st.tam=b.getAttribute("data-tam"); document.querySelectorAll("[data-tam]").forEach(function(x){x.setAttribute("aria-checked",x===b);}); return; }
     if(t.id==="qm"){ st.qty=Math.max(1,st.qty-1); $("qty").value=st.qty; sub(); return; }
     if(t.id==="qp"){ st.qty=Math.min(99,st.qty+1); $("qty").value=st.qty; sub(); return; }
-    if(t.id==="addBtn"){ addCurrent(); return; }
+    if(t.id==="addBtn"||t.id==="addBtn2"){ addCurrent(); return; }
     var i;
     if((b=t.closest("[data-inc]"))){ i=+b.getAttribute("data-inc"); cart[i].qty=Math.min(99,cart[i].qty+1); }
     else if((b=t.closest("[data-dec]"))){ i=+b.getAttribute("data-dec"); cart[i].qty=Math.max(1,cart[i].qty-1); }
@@ -160,7 +170,7 @@
     else if(t.name==="arte"){ st.arte=t.value; sub(); }
   });
   document.addEventListener("focusout",function(e){ if(e.target.id==="qty") e.target.value=st.qty; });
-  var w=$("hWa"); w.href=wa("Olá, Sublimission! Vim pela loja e gostaria de mais informações.");
+  
   document.querySelectorAll("[data-wa]").forEach(function(a){ a.href=wa(a.getAttribute("data-wa")); a.target="_blank"; a.rel="noopener"; });
   window.addEventListener("hashchange",route);
   window.addEventListener("storage",function(){ load(); badge(); });
