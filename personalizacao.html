@@ -36,6 +36,51 @@
 </header>
 <main id="topo">
 <div class="phead"><div class="wrap"><div class="eyebrow">Personalização</div><h1>Personalização <span class='grad'>de kimono</span></h1><p>Escolha o pacote, veja como fica o seu nome no kimono e peça para a equipe toda.</p></div></div>
+<section id="previa" class="sim"><div class="wrap">
+  <div class="sec-head">
+    <div class="eyebrow">Simulador do seu kimono</div>
+    <h2>Monte o <span class="grad">seu visual</span></h2>
+    <p>Escolha o nome, a fonte e a cor e veja na hora como fica nas costas do kimono. É uma simulação; o acabamento final é ajustado pela nossa equipe.</p>
+  </div>
+  <div class="pv">
+    <div class="pv-wrap">
+      <span class="pv-badge">Prévia ao vivo</span>
+      <div class="pv-stage" id="pvStage">
+        <img id="pvK" loading="lazy" decoding="async" src="img/kimono-limpo.jpg" alt="Prévia do kimono, vista das costas" width="900" height="1194">
+        <img class="pv-m" id="pvM" src="img/sm-mark.png" alt="" width="300" height="206">
+        <div class="pv-t pv-n" id="pvN">NOME</div>
+        <div class="pv-l" id="pvL"></div>
+        <div class="pv-t pv-a" id="pvA"><span id="pvAt">SUA ARTE AQUI</span><img loading="lazy" decoding="async" id="pvAi" alt="" hidden></div>
+        <div class="pv-t pv-i" id="pvI">@SEUINSTAGRAM</div>
+      </div>
+    </div>
+    <form class="pv-f" id="pvF" novalidate>
+      <div class="pv-s"><span class="pv-n1">1</span><div class="pv-g">
+        <label for="pvNome">Nome nas costas<input id="pvNome" maxlength="18" placeholder="Ex.: JOÃO VICTOR" autocomplete="off"></label>
+        <label for="pvArte">Equipe ou frase da arte<input id="pvArte" maxlength="30" placeholder="Ex.: SUA EQUIPE" autocomplete="off"></label>
+        <label for="pvIg">Seu Instagram na barra<input id="pvIg" maxlength="24" placeholder="Ex.: @seuinstagram" autocomplete="off"></label>
+      </div></div>
+      <div class="pv-s"><span class="pv-n1">2</span><div class="pv-g">
+        <div class="pv-c"><span>Cor do kimono</span><div class="pv-st" role="radiogroup" aria-label="Cor do kimono"><button type="button" class="kc2 on" role="radio" aria-checked="true" data-k="branco" data-n="Branco" style="--c:#f4f4f4"><i></i>Branco</button><button type="button" class="kc2" role="radio" aria-checked="false" data-k="preto" data-n="Preto" style="--c:#15161a"><i></i>Preto</button><button type="button" class="kc2" role="radio" aria-checked="false" data-k="azul" data-n="Azul" style="--c:#1646b9"><i></i>Azul</button></div></div>
+        <div class="pv-c"><span>Fonte das letras</span><div class="pv-fonts" role="radiogroup" aria-label="Fonte das letras"><button type="button" class="fo on" role="radio" aria-checked="true" data-f="saira" data-ff="'Saira Condensed',sans-serif" data-fs="italic" data-fw="900" style="font-family:'Saira Condensed',sans-serif;font-style:italic;font-weight:900">Esportiva</button><button type="button" class="fo" role="radio" aria-checked="false" data-f="bebas" data-ff="'Bebas Neue',sans-serif" data-fs="normal" data-fw="400" style="font-family:'Bebas Neue',sans-serif;font-style:normal;font-weight:400">Clássica</button><button type="button" class="fo" role="radio" aria-checked="false" data-f="russo" data-ff="'Russo One',sans-serif" data-fs="normal" data-fw="400" style="font-family:'Russo One',sans-serif;font-style:normal;font-weight:400">Forte</button><button type="button" class="fo" role="radio" aria-checked="false" data-f="orbitron" data-ff="'Orbitron',sans-serif" data-fs="normal" data-fw="900" style="font-family:'Orbitron',sans-serif;font-style:normal;font-weight:900">Futurista</button><button type="button" class="fo" role="radio" aria-checked="false" data-f="marker" data-ff="'Permanent Marker',cursive" data-fs="normal" data-fw="400" style="font-family:'Permanent Marker',cursive;font-style:normal;font-weight:400">Street</button></div></div>
+        <div class="pv-c"><span>Estilo do nome</span><div class="pv-st" role="radiogroup" aria-label="Estilo do nome"><button type="button" class="stl on" role="radio" aria-checked="true" data-s="solid">Sólido</button><button type="button" class="stl" role="radio" aria-checked="false" data-s="outline">Contorno</button><button type="button" class="stl" role="radio" aria-checked="false" data-s="grad">Degradê</button></div></div>
+      </div></div>
+      <div class="pv-s"><span class="pv-n1">3</span><div class="pv-g">
+        <div class="pv-c"><span>Cor da estampa</span><div role="radiogroup" aria-label="Cor da estampa"><button type="button" class="sw on" role="radio" aria-checked="true" data-c="#0b0b0b" data-n="Preto" style="--c:#0b0b0b" aria-label="Preto"></button><button type="button" class="sw sw-w" role="radio" aria-checked="false" data-c="#f4f4f4" data-n="Branco" style="--c:#f4f4f4" aria-label="Branco"></button><button type="button" class="sw" role="radio" aria-checked="false" data-c="#1f4fd8" data-n="Azul" style="--c:#1f4fd8" aria-label="Azul"></button><button type="button" class="sw" role="radio" aria-checked="false" data-c="#c8102e" data-n="Vermelho" style="--c:#c8102e" aria-label="Vermelho"></button><button type="button" class="sw" role="radio" aria-checked="false" data-c="#0f8a43" data-n="Verde" style="--c:#0f8a43" aria-label="Verde"></button><button type="button" class="sw" role="radio" aria-checked="false" data-c="#d99a00" data-n="Dourado" style="--c:#d99a00" aria-label="Dourado"></button><button type="button" class="sw" role="radio" aria-checked="false" data-c="#6a1fd8" data-n="Roxo" style="--c:#6a1fd8" aria-label="Roxo"></button><button type="button" class="sw" role="radio" aria-checked="false" data-c="#e0560f" data-n="Laranja" style="--c:#e0560f" aria-label="Laranja"></button></div></div>
+        <div class="pv-tg"><label class="tg"><input type="checkbox" id="pvLine" checked><span>Linha sob o nome</span></label><label class="tg"><input type="checkbox" id="pvMark" checked><span>Símbolo Sublimission</span></label></div>
+      </div></div>
+      <div class="pv-s"><span class="pv-n1">4</span><div class="pv-g">
+        <div class="pv-up">
+          <label class="btn ghost sm" for="pvFile">Usar a minha logo (imagem)</label>
+          <input type="file" id="pvFile" accept="image/*" hidden>
+          <button type="button" class="clear" id="pvRm" hidden>Remover logo</button>
+        </div>
+      </div></div>
+      <a class="btn big" id="pvAdd" href="loja.html#/produto/completa">Pedir com este visual</a>
+      <p class="pv-note">Sua logo só aparece aqui na prévia, nada é enviado pelo site. Depois do pedido você manda o arquivo (PNG vetorizado) pelo WhatsApp. Personalização completa: R$ 170,00 + frete.</p>
+    </form>
+  </div>
+</div></section>
 <div class="band" id="precos"><section><div class="wrap">
   <div class="sec-head">
     <div class="eyebrow">Personalização completa</div>
@@ -84,50 +129,7 @@
   </div>
 </div></section></div>
 
-<section id="previa" class="sim"><div class="wrap">
-  <div class="sec-head">
-    <div class="eyebrow">Simulador do seu kimono</div>
-    <h2>Monte o <span class="grad">seu visual</span></h2>
-    <p>Escolha o nome, a fonte e a cor e veja na hora como fica nas costas do kimono. É uma simulação; o acabamento final é ajustado pela nossa equipe.</p>
-  </div>
-  <div class="pv">
-    <div class="pv-wrap">
-      <span class="pv-badge">Prévia ao vivo</span>
-      <div class="pv-stage" id="pvStage">
-        <img loading="lazy" decoding="async" src="img/kimono-limpo.jpg" alt="Prévia do kimono branco, vista das costas" width="900" height="1194">
-        <img class="pv-m" id="pvM" src="img/sm-mark.png" alt="" width="300" height="206">
-        <div class="pv-t pv-n" id="pvN">NOME</div>
-        <div class="pv-l" id="pvL"></div>
-        <div class="pv-t pv-a" id="pvA"><span id="pvAt">SUA ARTE AQUI</span><img loading="lazy" decoding="async" id="pvAi" alt="" hidden></div>
-        <div class="pv-t pv-i" id="pvI">@SEUINSTAGRAM</div>
-      </div>
-    </div>
-    <form class="pv-f" id="pvF" novalidate>
-      <div class="pv-s"><span class="pv-n1">1</span><div class="pv-g">
-        <label for="pvNome">Nome nas costas<input id="pvNome" maxlength="18" placeholder="Ex.: JOÃO VICTOR" autocomplete="off"></label>
-        <label for="pvArte">Equipe ou frase da arte<input id="pvArte" maxlength="30" placeholder="Ex.: SUA EQUIPE" autocomplete="off"></label>
-        <label for="pvIg">Seu Instagram na barra<input id="pvIg" maxlength="24" placeholder="Ex.: @seuinstagram" autocomplete="off"></label>
-      </div></div>
-      <div class="pv-s"><span class="pv-n1">2</span><div class="pv-g">
-        <div class="pv-c"><span>Fonte das letras</span><div class="pv-fonts" role="radiogroup" aria-label="Fonte das letras"><button type="button" class="fo on" role="radio" aria-checked="true" data-f="saira" data-ff="'Saira Condensed',sans-serif" data-fs="italic" data-fw="900" style="font-family:'Saira Condensed',sans-serif;font-style:italic;font-weight:900">Esportiva</button><button type="button" class="fo" role="radio" aria-checked="false" data-f="bebas" data-ff="'Bebas Neue',sans-serif" data-fs="normal" data-fw="400" style="font-family:'Bebas Neue',sans-serif;font-style:normal;font-weight:400">Clássica</button><button type="button" class="fo" role="radio" aria-checked="false" data-f="russo" data-ff="'Russo One',sans-serif" data-fs="normal" data-fw="400" style="font-family:'Russo One',sans-serif;font-style:normal;font-weight:400">Forte</button><button type="button" class="fo" role="radio" aria-checked="false" data-f="orbitron" data-ff="'Orbitron',sans-serif" data-fs="normal" data-fw="900" style="font-family:'Orbitron',sans-serif;font-style:normal;font-weight:900">Futurista</button><button type="button" class="fo" role="radio" aria-checked="false" data-f="marker" data-ff="'Permanent Marker',cursive" data-fs="normal" data-fw="400" style="font-family:'Permanent Marker',cursive;font-style:normal;font-weight:400">Street</button></div></div>
-        <div class="pv-c"><span>Estilo do nome</span><div class="pv-st" role="radiogroup" aria-label="Estilo do nome"><button type="button" class="stl on" role="radio" aria-checked="true" data-s="solid">Sólido</button><button type="button" class="stl" role="radio" aria-checked="false" data-s="outline">Contorno</button><button type="button" class="stl" role="radio" aria-checked="false" data-s="grad">Degradê</button></div></div>
-      </div></div>
-      <div class="pv-s"><span class="pv-n1">3</span><div class="pv-g">
-        <div class="pv-c"><span>Cor da estampa</span><div role="radiogroup" aria-label="Cor da estampa"><button type="button" class="sw on" role="radio" aria-checked="true" data-c="#0b0b0b" data-n="Preto" style="--c:#0b0b0b" aria-label="Preto"></button><button type="button" class="sw" role="radio" aria-checked="false" data-c="#1f4fd8" data-n="Azul" style="--c:#1f4fd8" aria-label="Azul"></button><button type="button" class="sw" role="radio" aria-checked="false" data-c="#c8102e" data-n="Vermelho" style="--c:#c8102e" aria-label="Vermelho"></button><button type="button" class="sw" role="radio" aria-checked="false" data-c="#0f8a43" data-n="Verde" style="--c:#0f8a43" aria-label="Verde"></button><button type="button" class="sw" role="radio" aria-checked="false" data-c="#d99a00" data-n="Dourado" style="--c:#d99a00" aria-label="Dourado"></button><button type="button" class="sw" role="radio" aria-checked="false" data-c="#6a1fd8" data-n="Roxo" style="--c:#6a1fd8" aria-label="Roxo"></button><button type="button" class="sw" role="radio" aria-checked="false" data-c="#e0560f" data-n="Laranja" style="--c:#e0560f" aria-label="Laranja"></button></div></div>
-        <div class="pv-tg"><label class="tg"><input type="checkbox" id="pvLine" checked><span>Linha sob o nome</span></label><label class="tg"><input type="checkbox" id="pvMark" checked><span>Símbolo Sublimission</span></label></div>
-      </div></div>
-      <div class="pv-s"><span class="pv-n1">4</span><div class="pv-g">
-        <div class="pv-up">
-          <label class="btn ghost sm" for="pvFile">Usar a minha logo (imagem)</label>
-          <input type="file" id="pvFile" accept="image/*" hidden>
-          <button type="button" class="clear" id="pvRm" hidden>Remover logo</button>
-        </div>
-      </div></div>
-      <a class="btn big" id="pvAdd" href="loja.html#/produto/completa">Pedir com este visual</a>
-      <p class="pv-note">Sua logo só aparece aqui na prévia, nada é enviado pelo site. Depois do pedido você manda o arquivo (PNG vetorizado) pelo WhatsApp. Personalização completa: R$ 170,00 + frete.</p>
-    </form>
-  </div>
-</div></section>
+
 
 <div class="band" id="equipes"><section><div class="wrap">
   <div class="sec-head">

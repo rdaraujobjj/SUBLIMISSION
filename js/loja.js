@@ -65,9 +65,10 @@
        '<button type="button" class="btn big" id="addBtn">Adicionar ao carrinho</button><a class="btn ghost" href="#/">Continuar comprando</a></div></div></div>';
     h+='<div class="sbar" id="sbar"><div><small>Total</small><b id="psub2"></b></div><button type="button" class="btn" id="addBtn2">Adicionar ao carrinho</button></div>';
     $("prod").innerHTML=h;
-    try{ var pv=JSON.parse(localStorage.getItem("sm-previa")||"null");
+    var pvk=""; try{ var pv=JSON.parse(localStorage.getItem("sm-previa")||"null"); if(pv&&pv.kimono) pvk=pv.kimono;
       if(pv && o.nome && pv.nome && $("pNome")){ $("pNome").value=pv.nome; st.nome=pv.nome; }
       if(pv && o.obs && $("pObs") && (pv.nome||pv.arte)){ var ob="Visual da prévia: fonte "+pv.fonte+", estilo "+pv.estilo+", cor "+pv.cor+(pv.arte?", arte \""+pv.arte+"\"":"")+(pv.ig?", Instagram "+pv.ig:""); $("pObs").value=ob; st.obs=ob; } }catch(_){}
+    if(pvk && o.kimono){ var chip=document.querySelector('[data-cor="'+pvk+'"]'); if(chip) chip.click(); }
     sub();
   }
   function sub(){ var el=$("psub"); if(!el||!cur) return; var e=(cur.opcoes.arte&&st.arte==="vetorizar")?C.vetorizacao:0; var tx=cur.preco==null?"Sob consulta":money(cur.preco*st.qty+e); el.textContent=tx; var e2=$("psub2"); if(e2) e2.textContent=tx; }
@@ -104,11 +105,11 @@
     var lines=cart.map(function(l,i){ var p=BY[l.pid];
       return '<li class="ci"><img src="'+p.imagens[0]+'" alt="" loading="lazy"><div><h3>'+esc(p.nome)+'</h3><div class="det">'+det(l)+'</div></div><div class="pr">'+(p.preco==null?"Consultar":money(p.preco*l.qty))+'</div>'+
         '<div class="ctl"><button type="button" data-dec="'+i+'" aria-label="Diminuir">−</button><span>'+l.qty+'</span><button type="button" data-inc="'+i+'" aria-label="Aumentar">+</button><button type="button" class="rm" data-rm="'+i+'">remover</button></div></li>'; }).join("");
-    el.innerHTML='<ul class="cl">'+lines+'</ul><aside class="cs"><h2 style="font-size:1.8rem">Resumo</h2><dl><div><dt>Subtotal</dt><dd>'+money(t.sub)+'</dd></div>'+
+    el.innerHTML='<div><div class="cl-head"><p>'+count()+(count()===1?' item':' itens')+'</p><button type="button" class="btn ghost danger" id="clr2">Limpar carrinho</button></div><ul class="cl">'+lines+'</ul></div><aside class="cs"><h2 style="font-size:1.8rem">Resumo</h2><dl><div><dt>Subtotal</dt><dd>'+money(t.sub)+'</dd></div>'+
       (t.extra?'<div><dt>Vetorização</dt><dd>'+money(t.extra)+'</dd></div>':'')+'<div><dt>Frete</dt><dd>A combinar</dd></div></dl>'+
       '<div class="tot"><span>Total</span><strong>'+money(t.total)+'</strong></div>'+(t.consult?'<p class="note">Há item a consultar, que não entra no total.</p>':'')+
       '<label>Seu nome <input id="cNome" autocomplete="name" placeholder="Como podemos te chamar?"></label>'+
-      '<a class="btn big" id="send" target="_blank" rel="noopener" href="#">Finalizar no WhatsApp</a><a class="btn ghost" href="#/">Continuar comprando</a><button type="button" class="clear" id="clr">Esvaziar carrinho</button><p class="note">O valor final e o frete são confirmados na conversa. Pix, cartão ou dinheiro.</p></aside>';
+      '<a class="btn big" id="send" target="_blank" rel="noopener" href="#">Finalizar no WhatsApp</a><a class="btn ghost" href="#/">Continuar comprando</a><p class="note">O valor final e o frete são confirmados na conversa. Pix, cartão ou dinheiro.</p></aside>';
   }
   function build(){
     var t=totals(), nome=($("cNome")||{}).value||"";
@@ -155,7 +156,7 @@
     if((b=t.closest("[data-inc]"))){ i=+b.getAttribute("data-inc"); cart[i].qty=Math.min(99,cart[i].qty+1); }
     else if((b=t.closest("[data-dec]"))){ i=+b.getAttribute("data-dec"); cart[i].qty=Math.max(1,cart[i].qty-1); }
     else if((b=t.closest("[data-rm]"))){ cart.splice(+b.getAttribute("data-rm"),1); }
-    else if(t.id==="clr"){ if(confirm("Esvaziar o carrinho?")) cart=[]; else return; }
+    else if(t.id==="clr"||t.id==="clr2"){ if(confirm("Esvaziar o carrinho?")) cart=[]; else return; }
     else if(t.closest("#send")){ var s=$("send"); s.href=wa(build()); logOrder(); return; }
     else return;
     save(); renderCart(); badge();
